@@ -1,0 +1,412 @@
+<ThingDefs>
+	<List>
+		<ThingDef Type="Item" Name="Item_WRJ_Sword_Frostmourne" Parent="EquipmentBase">
+			<ThingName>Sương Chi Ai Thương</ThingName>
+			<TexPath>Spr\Object\frostmourne01.png</TexPath>
+			<FabaoTexPath>Spr\Object\frostmourne01.png</FabaoTexPath>
+			<Desc>Kiếm của hoàng tử loài người Arthas, được Đại Tiên Vương vô tình có được từ thời cổ đại và truyền lại cho người hữu duyên.</Desc>
+			<ModScale>0.05</ModScale>
+			<Beauty>150</Beauty>
+			<MaxStack>1</MaxStack>
+			<Rate>12</Rate>
+			<KeepModelColor>1</KeepModelColor>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Weapon">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="9999"/>
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+				</Prices>
+				<FabaoSuffix>Kiếm</FabaoSuffix>
+				<NotRandom>2</NotRandom>
+				<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingCrystal" count="100"/>
+					</CostItems>
+				</BeMade>
+				<Equip>
+					<Damage>72</Damage>
+					<AttackSpeed>1.8</AttackSpeed>
+					<AttackRange>3.5</AttackRange>
+					<AtkDamage>
+						<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+						<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+						<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+					</AtkDamage>
+					<AtkAnis>
+						<li Name="LJpugong1" HitPoint="11"/>
+						<li Name="LJpugong2" HitPoint="9"/>
+						<li Name="LJpugong3" HitPoint="15"/>
+						<li Name="LJpugong4" HitPoint="9"/>
+					</AtkAnis>
+					<WeaponKind>Sword</WeaponKind>
+				</Equip>
+				<Fabao>
+					<ActiveCondition>
+						<Condition eventid="Other" des="Hấp thụ 1 lần khí tức của Vĩnh Dạ" needcount="1"/>
+					</ActiveCondition>
+					<SpecialAbility>
+						<Ability Kind="HitAddRecovery" fParam1="0.5" Desc="50% sát thương gây ra sẽ được bổ sung vào linh khí của pháp bảo."/>
+						<Ability Kind="HitCountCostSkill" nParam1="3" sParam1="DamageSkill_4" Desc="Cứ sau 3 lần tấn công sẽ tung ra một pháp thuật lên kẻ thù."/>
+						<Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1="1" Desc="Đánh đổi sự vỡ nát, chống lại một lần tử vong và phục hồi tất cả sát thương."/>
+						<Ability Kind="HitCountAddMirror" nParam1="3" fParam1="10" Desc="Cứ sau 3 lần tấn công, tạo ra 1 đạo kiếm quang phân hóa, duy trì 10 giây."/>
+					</SpecialAbility>
+				</Fabao>
+				<UseLua>GameMain:GetMod('_FabaoHelper'):FabaoActiveWeather({'PermanentNight'})</UseLua>
+			</Item>
+			<Ling>
+				<Attenuation>0.1</Attenuation>
+				<Absorption>1</Absorption>
+				<Accommodate>100</Accommodate>
+			</Ling>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_WRJ_ShenLingZhu" Parent="EquipmentBase">
+			<ThingName>Thánh Linh Châu</ThingName>
+			<TexPath>Spr\Object\lingzhu.png</TexPath>
+			<FabaoTexPath>Spr\Object\lingzhu.png</FabaoTexPath>
+			<Desc>Linh châu được Đại Tiên Vương vô tình có được trong chuyến du ngoạn, bên trong chứa đựng ngũ hành ba động mãnh liệt.
+				\n【Hiệu ứng khi đeo】
+				\n Tất cả kỹ năng tăng thêm 10 cấp, khiên tăng cường, kháng sát thương 5 hệ tăng cường.
+				\n【Hiệu ứng bí bảo】
+				\n Sát thương ngũ hành tăng, có tỷ lệ bạo kích, mất hiệu ứng khi đeo. (Sau khi trang bị, chuột phải để hấp thụ thời tiết bão sét.)</Desc>
+			<Beauty>150</Beauty>
+			<MaxStack>1</MaxStack>
+			<Rate>12</Rate>
+			<NotRandom>2</NotRandom>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Treasure" Kind="Equipment">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="9999"/>
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+				</Prices>
+				<FabaoSuffix>Châu</FabaoSuffix>
+				<NotRandom>2</NotRandom>
+				<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingCrystal" count="100"/>
+					</CostItems>
+				</BeMade>
+				<Equip>
+					<ToolModifier>Modifier_Item_ShengLingZhu</ToolModifier>
+				</Equip>
+				<Fabao>
+					<ActiveCondition>
+						<Condition eventid="Other" des="Hấp thụ 1 lần khí tức bão sét" needcount="1"/>
+					</ActiveCondition>
+					<SpecialAbility>
+						<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="2" Desc="Khi đấu pháp bảo, 100% gây ra 2 lần sát thương."/>
+						<Ability Kind="AtkRateDamageAddp" fParam1="0.3" fParam2="4" nParam1="0" Desc="Khi gây sát thương, có 30% tỷ lệ gây ra 5 lần sát thương."/>
+						<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="2" nParam1="0" sParam1="Jin" Desc="Gây thêm 200% sát thương lên mục tiêu thuộc tính Kim"/>
+						<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="2" nParam1="0" sParam1="Mu" Desc="Gây thêm 200% sát thương lên mục tiêu thuộc tính Mộc"/>
+						<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="2" nParam1="0" sParam1="Shui" Desc="Gây thêm 200% sát thương lên mục tiêu thuộc tính Thủy"/>
+						<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="2" nParam1="0" sParam1="Huo" Desc="Gây thêm 200% sát thương lên mục tiêu thuộc tính Hỏa"/>
+						<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="2" nParam1="0" sParam1="Tu" Desc="Gây thêm 200% sát thương lên mục tiêu thuộc tính Thổ"/>
+					</SpecialAbility>
+				</Fabao>
+				<UseLua>GameMain:GetMod('_FabaoHelper'):FabaoActiveWeather({'LightningStorm','LightningStormNoLong'})</UseLua>
+			</Item>
+			<Ling>
+				<Attenuation>0.1</Attenuation>
+				<Absorption>1</Absorption>
+				<Accommodate>100</Accommodate>
+			</Ling>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_WRJ_XL_yejiao" Parent="EquipmentBase">
+			<ThingName>Dạ Giảo</ThingName>
+			<TexPath>Spr\Object\XL_yejiao.png</TexPath>
+			<FabaoTexPath>Spr\Object\XL_yejiao.png</FabaoTexPath>
+			<Desc>Vòng cổ được Đại Tiên Vương vô tình có được trong chuyến du ngoạn, lạc hoa sinh phương xuân, cô nguyệt giảo thanh dạ.\n【Hiệu ứng khi đeo】\n Tất cả kỹ năng tăng thêm 5 cấp, khiên tăng cường, kháng sát thương 5 hệ tăng cường.\n【Hiệu ứng bí bảo】\n Một kiếm, xuyên thủng khiên, tước vũ khí, sát thương bay tăng, mất hiệu ứng khi đeo. (Sau khi trang bị, chuột phải để hấp thụ thời tiết bão sét.)</Desc>
+			<Beauty>150</Beauty>
+			<MaxStack>1</MaxStack>
+			<Rate>12</Rate>
+			<NotRandom>2</NotRandom>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Treasure" Kind="Equipment">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="9999"/>
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+				</Prices>
+				<FabaoSuffix>Liên</FabaoSuffix>
+				<NotRandom>2</NotRandom>
+				<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingCrystal" count="100"/>
+					</CostItems>
+				</BeMade>
+				<Equip>
+					<ToolModifier>Modifier_Item_XL_yejiao</ToolModifier>
+				</Equip>
+				<Fabao>
+					<ActiveCondition>
+						<Condition eventid="Other" des="Hấp thụ 1 lần khí tức bão sét" needcount="1"/>
+					</ActiveCondition>
+					<SpecialAbility>
+						<Ability Kind="FristHitPowerUp" fParam1="5" Desc="Uy lực của kiếm đầu tiên tăng 500%, bổ sung linh khí pháp bảo được đặt lại."/>
+						<Ability Kind="HitCountAddDamage" nParam1="2" sParam1="TheWholeBody" sParam2="FivePoison" Desc="Cứ sau 2 lần tấn công vào bản thể người tu hành, sẽ xuyên thủng khiên và gây thêm sát thương."/>
+						<Ability Kind="FlyDamageAddP" fParam1="0.05" Desc="Mỗi 1 giây phi kiếm bay, uy lực cơ bản tăng 5%, sẽ reset khi quay lại."/>
+						<Ability Kind="HitSameFabaoAndEffect" nParam1="3" nParam2="1" Desc="Cứ sau 3 lần tấn công cùng một pháp bảo, có thể khiến nó vô hiệu, thời gian duy trì liên quan đến phẩm cấp."/>
+					</SpecialAbility>
+				</Fabao>
+				<UseLua>GameMain:GetMod('_FabaoHelper'):FabaoActiveWeather({'LightningStorm','LightningStormNoLong'})</UseLua>
+			</Item>
+			<Ling>
+				<Attenuation>0.1</Attenuation>
+				<Absorption>1</Absorption>
+				<Accommodate>100</Accommodate>
+			</Ling>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_WRJ_JZ_xuanjiu" Parent="EquipmentBase">
+			<ThingName>Huyền Tửu</ThingName>
+			<TexPath>Spr\Object\JZ_xuanjiu.png</TexPath>
+			<FabaoTexPath>Spr\Object\JZ_xuanjiu.png</FabaoTexPath>
+			<Desc>Chiếc nhẫn được Đại Tiên Vương vô tình có được trong chuyến du ngoạn, mã não nhất hoành phù thúy ngọc, hồ thi chung nhật lẫm thiên phong.\n【Hiệu ứng khi đeo】\n Tất cả kỹ năng tăng thêm 5 cấp, khiên tăng cường, kháng sát thương 5 hệ tăng cường.\n【Hiệu ứng bí bảo】\n Kỹ năng Hộ Thể, Thuật Pháp, Ngự Kiếm tăng thêm 10 cấp, luân chuyển quanh thân, mất hiệu ứng khi đeo. (Sau khi trang bị, chuột phải để hấp thụ thời tiết bão bụi.)</Desc>
+			<Beauty>150</Beauty>
+			<MaxStack>1</MaxStack>
+			<Rate>12</Rate>
+			<NotRandom>2</NotRandom>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Treasure" Kind="Equipment">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="9999"/>
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+				</Prices>
+				<FabaoSuffix>Giới</FabaoSuffix>
+				<NotRandom>2</NotRandom>
+				<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingCrystal" count="100"/>
+					</CostItems>
+				</BeMade>
+				<Equip>
+					<ToolModifier>Modifier_Item_JZ_xuanjiu</ToolModifier>
+				</Equip>
+				<Fabao>
+					<ActiveCondition>
+						<Condition eventid="Other" des="Hấp thụ 1 lần thời tiết bão bụi" needcount="1"/>
+					</ActiveCondition>
+					<SpecialAbility>
+						<Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Longxinyinyanggui" Desc="Kỹ năng Hộ Thể tăng 10"/>
+						<Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Wuqileifu" Desc="Kỹ năng Thuật Pháp tăng 10"/>
+						<Ability Kind="Sync_AddEquptDataModifier" sParam1="Mibao_Yuanshenxinjian" Desc="Kỹ năng Ngự Kiếm tăng 10"/>
+						<Ability Kind="CantAttack" Desc="Luân chuyển quanh thân, không chủ động tấn công, tập trung phòng thủ."/>
+					</SpecialAbility>
+				</Fabao>
+				<UseLua>GameMain:GetMod('_FabaoHelper'):FabaoActiveWeather({'DustStorm'})</UseLua>
+			</Item>
+			<Ling>
+				<Attenuation>0.1</Attenuation>
+				<Absorption>1</Absorption>
+				<Accommodate>100</Accommodate>
+			</Ling>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_WRJ_SP_liujingyanghui" Parent="EquipmentBase">
+			<ThingName>Lưu Cảnh Dương Huy</ThingName>
+			<TexPath>Spr\Object\SP_liujingyanghui.png</TexPath>
+			<FabaoTexPath>Spr\Object\SP_liujingyanghui.png</FabaoTexPath>
+			<Desc>Phụ kiện được Đại Tiên Vương vô tình có được trong chuyến du ngoạn, khi đeo thì kết lục huyền lê, bảo chi diệu vi. Phù thái chiếu xán, lưu cảnh dương huy.\n【Hiệu ứng khi đeo】\n Tất cả kỹ năng tăng thêm 5 cấp, khiên tăng cường, kháng sát thương 5 hệ tăng cường.\n【Hiệu ứng bí bảo】\n Tấn công có tỷ lệ tăng sát thương, thuộc tính pháp bảo tăng 50%, mất hiệu ứng khi đeo. (Sau khi trang bị, chuột phải để hấp thụ thời tiết chướng khí.)</Desc>
+			<Beauty>150</Beauty>
+			<MaxStack>1</MaxStack>
+			<Rate>12</Rate>
+			<NotRandom>2</NotRandom>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Treasure" Kind="Equipment">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="9999"/>
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+				</Prices>
+				<FabaoSuffix>Bội</FabaoSuffix>
+				<NotRandom>2</NotRandom>
+				<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingCrystal" count="100"/>
+					</CostItems>
+				</BeMade>
+				<Equip>
+					<ToolModifier>Modifier_Item_SP_liujingyanghui</ToolModifier>
+				</Equip>
+				<Fabao>
+					<ActiveCondition>
+						<Condition eventid="Other" des="Hấp thụ 1 lần thời tiết chướng khí" needcount="1"/>
+					</ActiveCondition>
+					<SpecialAbility>
+						<Ability Kind="AtkRateDamageAddp" fParam1="0.1" fParam2="0.5" nParam1="1" nParam2="1" Desc="Khi tấn công bản thể địch, có 10% tỷ lệ gây thêm sát thương bằng 50% linh khí hiện tại của mục tiêu."/>
+						<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoPowerAddP" fParam2="0.3" nParam1="1" Desc="Tăng cơ bản uy lực pháp bảo thêm 50%."/>
+						<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoRepelResistanceAddV" fParam2="0.3" nParam1="1" Desc="Tăng cơ bản kháng đẩy lùi của pháp bảo thêm 50%."/>
+						<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoTurnSpeedAddP" fParam2="0.3" nParam1="1" Desc="Tăng cơ bản tốc độ xoay của pháp bảo thêm 50%."/>
+						<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoLingRecoverAddP" fParam2="0.3" nParam1="1" Desc="Tăng cơ bản tốc độ hồi linh khí pháp bảo thêm 50%."/>
+						<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoRepelDistanceAddV" fParam2="0.3" nParam1="1" Desc="Tăng cơ bản khoảng cách đẩy lùi của pháp bảo thêm 50%."/>
+					</SpecialAbility>
+				</Fabao>
+				<UseLua>GameMain:GetMod('_FabaoHelper'):FabaoActiveWeather({'Miasma'})</UseLua>
+			</Item>
+			<Ling>
+				<Attenuation>0.1</Attenuation>
+				<Absorption>1</Absorption>
+				<Accommodate>100</Accommodate>
+			</Ling>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_WRJ_SP_furonghonge" Parent="EquipmentBase">
+			<ThingName>Phù Dung Hồng Ngạc</ThingName>
+			<TexPath>Spr\Object\SP_furonghonge.png</TexPath>
+			<FabaoTexPath>Spr\Object\SP_furonghonge.png</FabaoTexPath>
+			<Desc>Phụ kiện được Đại Tiên Vương vô tình có được trong chuyến du ngoạn, vượt sông hái phù dung, trang sức trên bạch ngọc, trở thành phù dung bội.\n【Hiệu ứng khi đeo】\n Tất cả kỹ năng tăng thêm 5 cấp, khiên tăng cường, kháng sát thương 5 hệ tăng cường.\n【Hiệu ứng bí bảo】\n Tăng sát thương bị động, tăng sát thương khi hao linh, hút linh, mất hiệu ứng khi đeo. (Sau khi trang bị, chuột phải để hấp thụ thời tiết gió phơn.)</Desc>
+			<Beauty>150</Beauty>
+			<MaxStack>1</MaxStack>
+			<Rate>12</Rate>
+			<NotRandom>2</NotRandom>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Treasure" Kind="Equipment">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="9999"/>
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="9999" />
+						<SalePrice Value="9999" />
+					</li>
+				</Prices>
+				<FabaoSuffix>Bội</FabaoSuffix>
+				<NotRandom>2</NotRandom>
+				<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingCrystal" count="100"/>
+					</CostItems>
+				</BeMade>
+				<Equip>
+					<ToolModifier>Modifier_Item_SP_furonghonge</ToolModifier>
+				</Equip>
+				<Fabao>
+					<ActiveCondition>
+						<Condition eventid="Other" des="Hấp thụ 1 lần thời tiết gió phơn" needcount="1"/>
+					</ActiveCondition>
+					<SpecialAbility>
+						<Ability Kind="AgeAddPowerUp" fParam1="5" fParam2="0.5" Desc="Uy lực pháp bảo càng lớn khi người dùng càng gần giới hạn tuổi thọ."/>
+						<Ability Kind="HitAddRecovery" fParam1="0.5" Desc="50% sát thương gây ra sẽ được bổ sung vào linh khí của pháp bảo."/>
+						<Ability Kind="LastLingCostPowerUp" nParam1="500" fParam1="0.1" fParam2="10" Desc="Mỗi khi tiêu hao 500 điểm linh khí, sát thương tăng 10%, tối đa tăng 1000%. Đặt lại khi pháp bảo bổ sung linh khí."/>
+						<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="1" Desc="Khi tấn công bản thể địch, gây 2 lần sát thương."/>
+						<Ability Kind="DanCountAddPowerUp" fParam1="0.05" Desc="Mỗi loại đan dược đã uống, uy lực tăng 5%."/>
+					</SpecialAbility>
+				</Fabao>
+				<UseLua>GameMain:GetMod('_FabaoHelper'):FabaoActiveWeather({'FohnNoFeng','Fohn'})</UseLua>
+			</Item>
+			<Ling>
+				<Attenuation>0.1</Attenuation>
+				<Absorption>1</Absorption>
+				<Accommodate>100</Accommodate>
+			</Ling>
+		</ThingDef>
+	</List>
+</ThingDefs>

@@ -1,0 +1,209 @@
+﻿<ThingDefs>
+	<List>
+		<ThingDef Type="Building" Name="DiePlace" Parent="FurnitureBase">
+			<ThingName>Điểm Đặt Di Hài</ThingName>
+			<Desc>Nơi khổ sai thu thập di hài của những người hấp hối.</Desc>
+			<TileID>271</TileID>
+			<Color>655E00FF</Color>
+			<SelectAble>1</SelectAble>
+			<CastShadow>0</CastShadow>
+			<BlockLight>0</BlockLight>
+			<MaxHitPoints>1</MaxHitPoints>
+			<VisionRadius>0</VisionRadius>
+			<BlockMissile>0</BlockMissile>
+			<Flammability>
+				<Flammability>0</Flammability>
+				<FlameSpawnThingDef></FlameSpawnThingDef>
+				<FlameSpawnChance>0</FlameSpawnChance>
+				<BurningPoint>500</BurningPoint>
+			</Flammability>
+			<Tags>
+				<Tag Name="DiePlace" Level="1"/>
+			</Tags>
+			<ColliderKind>None</ColliderKind>
+			<Collider>
+				<Data>
+				[6],
+				</Data>
+				<WorkOffset>
+					<li Index="0" Ang="180"/>
+				</WorkOffset>
+			</Collider>
+			<Building>
+				<AutoUnLock>1</AutoUnLock>
+				<NoFengshui>1</NoFengshui>
+				<NoFight>1</NoFight>
+				<TerrainAffordanceNeeded>GroundShallowWater</TerrainAffordanceNeeded>
+				<BePackage>0</BePackage>
+				<BasePracticeEffectiveness>1.2</BasePracticeEffectiveness>
+				<BeMade>
+					<WorkToMake>1</WorkToMake>
+					<Quality>0</Quality>
+					<CostStuffCount>0</CostStuffCount>
+				</BeMade>
+			</Building>
+		</ThingDef>
+		
+		<ThingDef Type="Building" Name="WRJ_Taobao" Parent="ProductionBase">
+			<ThingName>Cửa Hàng Taobao</ThingName>
+			<Desc>Cửa hàng Taobao khiến người ta không thể nhịn được mà muốn "chặt tay".</Desc>
+			<TexScale>0.65</TexScale>
+			<TexPath>res/Sprs/building/building_ManufacturingStation1a</TexPath>
+			<BlockLight>1</BlockLight>
+			<SelectAble>1</SelectAble>
+			<CastShadow>1</CastShadow>
+			<Beauty>5</Beauty>
+			<Collider>
+				<Data>
+					[7,1],
+				</Data>
+				<Offset>
+					<y>0.5</y>
+					<x>0.5</x>
+				</Offset>
+				<WorkOffset>
+					<li Index="0" X="0.5" Y="-0.13" Ang="10"/>
+				</WorkOffset>
+			</Collider>
+			<Building>
+				<BePackage>1</BePackage>
+				<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+				<CanMakeRoom>0</CanMakeRoom>
+				<WorkAnimation>produce</WorkAnimation>
+				<WorkTexPath>res/Sprs/building/building_ManufacturingStation1b</WorkTexPath>
+				<BeMade>
+					<WorkToMake>150</WorkToMake>
+					<Quality>0</Quality>
+					<StuffCategories>
+						<Stuff name="MetalBlock"/>
+						<Stuff name="WoodBlock"/>
+						<Stuff name="RockBlock"/>
+					</StuffCategories>
+					<CostStuffCount>8</CostStuffCount>
+				</BeMade>
+				<SnowRenderData>
+					<x>3.15</x>
+					<y>3.75</y>
+					<z>1</z>
+				</SnowRenderData>
+				<ProduceKind>Handwork</ProduceKind>
+				<Produces>
+					<Produce>
+						<ThingDef>Item_Jin_LingCrystal</ThingDef>
+						<Display>Kim Chi Linh Tinh</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_Mu_LingCrystal</ThingDef>
+						<Display>Mộc Chi Linh Tinh</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_Shui_LingCrystal</ThingDef>
+						<Display>Thủy Chi Linh Tinh</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_Huo_LingCrystal</ThingDef>
+						<Display>Hỏa Chi Linh Tinh</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_Tu_LingCrystal</ThingDef>
+						<Display>Thổ Chi Linh Tinh</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_ZhenTuBox</ThingDef>
+						<Display>Hộp Trận Đồ Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_MiBaoBox</ThingDef>
+						<Display>Hộp Bí Bảo Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_WonderBox</ThingDef>
+						<Display>Hộp Kỳ Quan Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_SoulBox</ThingDef>
+						<Display>Hộp Linh Tài Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_MetalBox</ThingDef>
+						<Display>Hộp Linh Bảo Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_RockBox</ThingDef>
+						<Display>Hộp Linh Thạch Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_DanBox</ThingDef>
+						<Display>Hộp Đan Dược Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_ClothesBox</ThingDef>
+						<Display>Hộp Pháp Y Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_CapeBox</ThingDef>
+						<Display>Hộp Áo Choàng Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_HorseBox</ThingDef>
+						<Display>Hộp Linh Khế Thần Bí</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_WRJ_Sword_Frostmourne</ThingDef>
+						<Display>Sương Chi Ai Thương</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_WRJ_ShenLingZhu</ThingDef>
+						<Display>Thánh Linh Châu</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_WRJ_XL_yejiao</ThingDef>
+						<Display>Dạ Giao</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_WRJ_JZ_xuanjiu</ThingDef>
+						<Display>Huyền Tửu</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_WRJ_SP_liujingyanghui</ThingDef>
+						<Display>Lưu Cảnh Dương Huy</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_WRJ_SP_furonghonge</ThingDef>
+						<Display>Phù Dung Hồng Ngạc</Display>
+						<Count>1</Count>
+					</Produce>
+					<Produce>
+						<ThingDef>Item_LunHui_Money</ThingDef>
+						<Display>Tam Giới Bảo Sao</Display>
+						<Count>1</Count>
+					</Produce>
+				</Produces>
+			</Building>
+			<StoryBnts>
+				<li Name="Ước Nguyện" Desc="Ước nguyện với Chúc Long" Story="Story_ZhuLongXuYuan" Cost="5"/>
+				<li Name="Chặt Tay" Desc="Không nhịn được mà mở Taobao" Story="Story_Taobao" Cost="5"/>
+			</StoryBnts>
+		</ThingDef>
+	</List>
+</ThingDefs>

@@ -1,0 +1,332 @@
+<ThingDefs>
+	<List>
+		<ThingDef Type="Item" Name="CustomDanBase" Parent="DanBase">
+			<MaxStack>1000</MaxStack>
+			<ThingName>Đan Dược Tùy Chỉnh</ThingName>
+			<TexPath>Spr\Object\danyao_ds.png</TexPath>
+			<Desc>Đan dược tùy chỉnh</Desc>
+			<Rate>1</Rate>
+			<Beauty>15</Beauty>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Dan">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="1"/>
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="1" />
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="1" />
+						<SalePrice Value="9999" />
+					</li>
+				</Prices>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>Hard1</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<Food>
+					<EatDirectable>1</EatDirectable>
+					<PracticeNutrition>1000</PracticeNutrition>
+				</Food>
+				<Elixir>
+					</Elixir>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="1"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+			<Element>
+				<Kind>None</Kind>
+				<Value>0</Value>
+			</Element>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_Dan_IncreaseLife_Gai" Parent="CustomDanBase">
+			<MaxStack>1000</MaxStack>
+			<ThingName>Đại Thánh Đan</ThingName>
+			<TexPath>Spr\Object\danyao_ds.png</TexPath>
+			<Desc>Tăng 180 năm tuổi thọ, giảm 10 điểm thiên khiển, giảm 50 điểm đạo hạnh, tăng 1000 điểm linh khí cơ bản, tăng 100% linh khí cơ bản, tăng 1000 tinh nguyên. Có thể uống liên tục.</Desc>
+			<Rate>9</Rate>
+			<Beauty>15</Beauty>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Dan">
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>Hard1</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<Food>
+					<EatDirectable>1</EatDirectable>
+					<PracticeNutrition>1000</PracticeNutrition>
+				</Food>
+				<Elixir>
+					<Modifier>Dan_IncreaseLife_Gai</Modifier>
+				</Elixir>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="1"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+			<Element>
+				<Kind>None</Kind>
+				<Value>0</Value>
+			</Element>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_Dan_GiantLing" Parent="CustomDanBase">
+			<MaxStack>1000</MaxStack>
+			<ThingName>Cự Linh Đan</ThingName>
+			<TexPath>Spr\Object\danyao_juling.png</TexPath>
+			<Desc>Đan dược thần kỳ có thể bổ sung 5 triệu linh khí. Có thể uống liên tục.</Desc>
+			<Rate>9</Rate>
+			<Beauty>15</Beauty>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Dan">
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>Hard1</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<Elixir>
+					<DiscipleOnly>1</DiscipleOnly>
+					<Modifier>Dan_Giant_Ling</Modifier>
+					<Ling>5000000</Ling>
+				</Elixir>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="100"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+			<Element>
+				<Kind>None</Kind>
+				<Value>0</Value>
+			</Element>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_Dan_GreateLing" Parent="CustomDanBase">
+			<MaxStack>1000</MaxStack>
+			<ThingName>Đại Linh Đan</ThingName>
+			<TexPath>Spr\Object\danyao_daling.png</TexPath>
+			<Desc>Đan dược thần kỳ có thể bổ sung 1 triệu linh khí. Có thể uống liên tục.</Desc>
+			<Rate>9</Rate>
+			<Beauty>15</Beauty>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Dan">
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>Hard1</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<Elixir>
+					<DiscipleOnly>1</DiscipleOnly>
+					<Modifier>Dan_Greate_Ling</Modifier>
+					<Ling>1000000</Ling>
+				</Elixir>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="100"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+			<Element>
+				<Kind>None</Kind>
+				<Value>0</Value>
+			</Element>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_Dan_ZhuLongNeiDan" Parent="CustomDanBase">
+			<MaxStack>1000</MaxStack>
+			<ThingName>Chúc Long Nội Đan</ThingName>
+			<TexPath>Spr\object\danyao_longzhu.png</TexPath>
+			<Desc>Linh đan được luyện chế từ nội đan của Chúc Long. Sau khi uống, có thể luyện hóa phân thần, điều khiển thêm 5 pháp bảo. Chỉ có hiệu lực khi uống lần đầu tiên.</Desc>
+			<Rate>12</Rate>
+			<Beauty>25</Beauty>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Dan">
+				<NotFengshuiItem>0</NotFengshuiItem>
+				<PhysicalLables>
+					<li>Smooth1</li>
+					<li>Hard1</li>
+					<li>Light1</li>
+				</PhysicalLables>
+				<Elixir>
+					<Lingering>1</Lingering>
+					<Modifier>Dan_FabaoNumAdd5</Modifier>
+					<Fesistance>0</Fesistance>
+				</Elixir>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="1000"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+			<Element>
+				<Kind>None</Kind>
+				<Value>25</Value>
+			</Element>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_Dan_NiuBiLieTianDan" Parent="CustomDanBase">
+			<MaxStack>1000</MaxStack>
+			<ThingName>Ngưu Bỉ Liệt Thiên Đan</ThingName>
+			<TexPath>Spr\object\danyao.png</TexPath>
+			<Desc>Thần đan thời Thái Cổ, tương truyền được Đại Tiên Vương luyện chế từ tinh hoa của Thiên Đạo bằng cách xé rách trời đất. Phương pháp luyện chế đã thất truyền. Uống đan này có thể tái hiện cảnh khai thiên lập địa trong Nguyên Thần, để có được 5 phân thần Nguyên Thần. Có thể uống liên tục.</Desc>
+			<Rate>12</Rate>
+			<Beauty>15</Beauty>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Dan">
+				<PhysicalLables>
+					<li>Smooth1</li>
+					<li>Hard1</li>
+					<li>Light1</li>
+				</PhysicalLables>
+				<Elixir>
+					<DiscipleOnly>1</DiscipleOnly>
+					<Lingering>1</Lingering>
+					<GodSoulCount>5</GodSoulCount>
+					<Fesistance>1</Fesistance>
+				</Elixir>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="9999"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+			<Element>
+				<Kind>None</Kind>
+			</Element>
+		</ThingDef>
+
+
+		<ThingDef Type="Item" Name="Item_Dan_XinzhaiWan" Parent="CustomDanBase">
+			<MaxStack>1000</MaxStack>
+			<ThingName>Tâm Trai Hoàn</ThingName>
+			<TexPath>Spr\object\danyao_z.png</TexPath>
+			<Desc>Linh đan được luyện chế từ tín ngưỡng của chúng sinh. Sau khi uống, có thể làm giảm tâm trạng.</Desc>
+			<Rate>12</Rate>
+			<Beauty>25</Beauty>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Dan">
+				<NotFengshuiItem>0</NotFengshuiItem>
+				<PhysicalLables>
+					<li>Smooth1</li>
+					<li>Hard1</li>
+					<li>Light1</li>
+				</PhysicalLables>
+				<Elixir>
+					<Lingering>1</Lingering>
+					<Modifier>Dan_XinzhaiWan</Modifier>
+				</Elixir>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="1000"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+			<Element>
+				<Kind>None</Kind>
+				<Value>25</Value>
+			</Element>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_Dan_CuiTiShenDan" Parent="CustomDanBase">
+			<MaxStack>1000</MaxStack>
+			<ThingName>Thối Thể Thần Đan</ThingName>
+			<TexPath>Spr\object\lingdan.png</TexPath>
+			<Desc>Linh đan được tạo nên từ tinh hoa của trời đất, mặt trời và mặt trăng. Sau khi uống, thể tu có thể nhận được nhiều loại tinh hoa hiếm có và tăng cường một số thuộc tính. Có thể uống liên tục.</Desc>
+			<Rate>1</Rate>
+			<Beauty>125</Beauty>
+			<ElementKind>None</ElementKind>
+			<Item Lable="Dan">
+				<NotFengshuiItem>0</NotFengshuiItem>
+				<PhysicalLables>
+					<li>Smooth1</li>
+					<li>Hard1</li>
+					<li>Light1</li>
+				</PhysicalLables>
+				<Elixir>
+					<Lingering>1</Lingering>
+					<Modifier>Dan_CuiTiShenDan</Modifier>
+				</Elixir>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="1000"/>
+					</CostItems>
+				</BeMade>
+				<DevourDatas>
+					<li Name="Item_BodyPractice_ShengMingLv3" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_SiWang" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_WuHui" Count="99" Rate="1"/>
+
+					<li Name="Item_BodyPractice_WuXing" Count="99" Rate="1"/>
+
+					<li Name="Item_BodyPractice_GuShouGuFen" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_GuShouJingXue" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_DaYaoYuanJing" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_XiongFengYuanJing" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="99" Rate="1"/>
+
+					<li Name="Item_BodyPractice_EXJin" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_EXMu" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_EXShui" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_EXHuo" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_EXTu" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_FengShuiLing" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_FengShuiSha" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_Chun" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_Xia" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_Qiu" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_Dong" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_YongYe" Count="99" Rate="1"/>
+
+
+					<li Name="Item_BodyPractice_JieMie" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_TaiXu" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_XuanTian" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_JiuYang" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_XuanYue" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_TaiYang" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_TaiYin" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_XianSui" Count="99" Rate="1"/>
+					<li Name="Item_BodyPractice_ShenSui" Count="99" Rate="1"/>
+
+					<li Name="Item_BodyPractice_BaBao" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_WanDao" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_QiQing" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_ZhouTian" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_XuanYang" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_Jian" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_LingYu" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_WanGu" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_XuanCi" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_QiSha" Count="11" Rate="1"/>
+					<li Name="Item_BodyPractice_XuanYin" Count="11" Rate="0.1"/>
+					<li Name="Item_BodyPractice_BaBao" Count="11" Rate="0.1"/>
+
+				</DevourDatas>
+			</Item>
+			<Element>
+				<Kind>None</Kind>
+				<Value>25</Value>
+			</Element>
+		</ThingDef>
+	</List>
+</ThingDefs>

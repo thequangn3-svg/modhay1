@@ -1,0 +1,33 @@
+<BPQuenchingMethods>
+	<List>
+		<Def Name="BPQuenchingMethods_1">
+			<DisplayName>Vô Cực Luyện Thể (cải tiến)</DisplayName>
+			<Desc>Đây là phương pháp luyện thể cấp thần đã được Đại Tiên Vương Đại Tiên cải tiến. Mỗi lần vận dụng phương pháp này sẽ thực hiện 1 lần luyện thể cấp thần lên bộ phận mục tiêu, tốc độ cao, không tốn nguyên liệu, chắc chắn sẽ ra phẩm chất màu cam.</Desc>
+			<RollCount>1</RollCount>
+			<CycleScaleAddtion>-0.7</CycleScaleAddtion>
+			<LabelMoreCount>10</LabelMoreCount>
+			<CostScaleAddtion>-1</CostScaleAddtion>
+			<LabelCacheWeightAddtion>
+				<li Name="Cache1" Value="10000"/>
+				<li Name="Cache2" Value="5000"/>
+				<li Name="Cache3" Value="2000"/>
+				<li Name="Cache4" Value="500"/>
+				<li Name="Cache5" Value="500"/>
+				<li Name="Cache6" Value="500"/>
+				<li Name="Cache7" Value="500"/>
+			</LabelCacheWeightAddtion>
+			<SpecialFlag>NEEDCACHE_Cache4</SpecialFlag>
+		</Def>
+		
+		<Def Name="BPQuenchingMethods_ReQuenching">
+			<DisplayName>Hủy Luyện Chi Pháp (cải tiến)</DisplayName>
+			<Desc>Sau khi được Đại Tiên Vương Đại Tiên cải tiến, bằng cách lợi dụng đặc tính xung khắc giữa sản phẩm linh khí và cơ thể của người luyện thể, sử dụng bất kỳ loại tinh hoa nào để hóa giải công phu luyện thể của một bộ phận, giúp nó trở về trạng thái phàm thai.</Desc>
+			<RollCount>1</RollCount>
+			<CycleScaleAddtion>-0.9</CycleScaleAddtion>
+			<LabelMoreCount>-1</LabelMoreCount>
+			<CostScaleAddtion>-1</CostScaleAddtion>
+			<CantLoop>1</CantLoop>
+			<SpecialFlag>RESET</SpecialFlag>
+		</Def>
+	</List>
+</BPQuenchingMethods>

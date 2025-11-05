@@ -1,0 +1,426 @@
+﻿<Stories>
+  <List>
+    <Story Name="Story_Taobao">
+      <DisplayName>Taobao</DisplayName>
+      <Desc>[NAME] không kìm được cơn ngứa tay, mở Taobao ra.</Desc>
+      <Selections>
+        <li>
+          <Display>Hội tụ hiền tài</Display>
+          <Tip>Tuyển rộng môn đồ</Tip>
+          <OKResult>
+            <![CDATA[
+                me:TriggerStory("Story_GuangShouMenTu");
+            ]]>
+          </OKResult>
+        </li>
+        <li>
+          <Display>Cuộn Sách Hình Bóng</Display>
+          <Tip>Triệu hồi boss</Tip>
+          <OKResult>
+            <![CDATA[
+                me:TriggerStory("Story_Item_SuoYingZhiJuan");
+            ]]>
+          </OKResult>
+        </li>
+        <li>
+          <Display>Nhận bí thể</Display>
+          <Tip>Nhận bí thể đặc biệt</Tip>
+          <OKResult>
+            <![CDATA[
+                me:DropSuperPartItem("SuperPart_Gong_1_7");
+                me:DropSuperPartItem("SuperPart_Gong_2_6");
+                me:DropSuperPartItem("SuperPart_DDFT_HSST");
+            ]]>
+          </OKResult>
+        </li>
+        <li>
+          <Display>Thái Hư Ảo Cảnh</Display>
+          <Tip>Thay đổi thời tiết</Tip>
+          <OKResult>
+            <![CDATA[
+                me:TriggerStory("Story_ChangeWeather");
+            ]]>
+          </OKResult>
+        </li>
+        <li>
+          <Display>Hồi Mộng Du Tiên</Display>
+          <Tip>Thay đổi nhạc nền</Tip>
+          <OKResult>
+            <![CDATA[
+                me:TriggerStory("Story_ChangeBGM");
+            ]]>
+          </OKResult>
+        </li>
+        <li>
+          <Display>Mở khóa công pháp</Display>
+          <Tip>Mở khóa các loại công pháp</Tip>
+          <OKResult>
+            <![CDATA[
+                me:TriggerStory("Story_UnlockGongWWYJ");
+            ]]>
+          </OKResult>
+        </li>
+        <li>
+          <Display>Nhận bí kíp</Display>
+          <Tip>Nhận bí kíp đặc biệt</Tip>
+          <OKResult>
+            <![CDATA[
+                me:DropEsoteric("Custom_Esoterica_NiuBi");
+                me:DropEsoteric("SpellEsoterica_Niubi");
+                me:DropEsoteric("DF_Esoterica_NiuBi");
+                me:DropEsoteric("TC_Esoterica_NiuBi");
+                me:DropEsoteric("Magic_Esoterica_FLTYS");
+                me:DropEsoteric("Magic_Esoterica_FBLC");
+                me:DropEsoteric("Magic_Esoterica_DBJ");
+                me:DropEsoteric("Magic_Esoterica_FSItemCreate_M");
+                me:DropEsoteric("Magic_Esoterica_BuildMine_M");
+                me:DropEsoteric("Magic_Esoterica_GodResurrectionA_M");
+                me:DropEsoteric("Magic_Esoterica_GodResurrectionB_M");
+            ]]>
+          </OKResult>
+        </li>
+        <li>
+          <Display>Không làm gì cả</Display>
+          <OKResult>
+            <![CDATA[
+                me:AddMsg("[NAME] đột nhiên không muốn 'chặt tay' nữa!");
+            ]]>
+          </OKResult>
+        </li>
+      </Selections>
+    </Story>
+
+    <Story Name="Story_ChangeWeather">
+      <DisplayName>Thái Hư Ảo Cảnh</DisplayName>
+      <Desc>Bạn muốn thay đổi thời tiết thành gì?</Desc>
+      <Kind>None</Kind>   
+      <Selections>
+        <li>
+          <Display>Trời quang</Display>
+          <OKResult>GameMain:GetMod("BuildModeHelper"):ChangeWeather("SunnyDay")</OKResult>
+        </li>         
+        <li>
+          <Display>Mưa nhỏ/Tuyết</Display>
+          <OKResult>GameMain:GetMod("BuildModeHelper"):ChangeWeather("LightRain")</OKResult>
+        </li>         
+        <li>
+          <Display>Bão bụi</Display>
+          <OKResult>GameMain:GetMod("BuildModeHelper"):ChangeWeather("DustStorm")</OKResult>
+        </li>
+        <li>
+          <Display>Đêm vĩnh cửu</Display>
+          <OKResult>GameMain:GetMod("BuildModeHelper"):ChangeWeather("PermanentNight")</OKResult>
+        </li>
+        <li>
+          <Display>Bão sấm sét</Display>
+          <OKResult>GameMain:GetMod("BuildModeHelper"):ChangeWeather("LightningStorm")</OKResult>
+        </li>
+        <li>
+          <Display>Gió phơn</Display>
+          <OKResult>GameMain:GetMod("BuildModeHelper"):ChangeWeather("FohnNoFeng")</OKResult>
+        </li>
+        <li>
+          <Display>Chướng khí</Display>
+          <OKResult>GameMain:GetMod("BuildModeHelper"):ChangeWeather("Miasma")</OKResult>
+        </li>
+        <li>
+          <Display>Linh khí dâng trào</Display>
+          <OKResult>world:BeginWeather("LingUpWave_Big",true);</OKResult>
+        </li>
+        <li>
+          <Display>Xóa tất cả thời tiết</Display>
+          <OKResult>World.Weather:ClearAllWeather();</OKResult>
+        </li>
+        <li>
+          <Display>Thôi</Display>
+        </li>
+      </Selections>
+    </Story>
+
+    <Story Name="Story_ChangeBGM">
+      <DisplayName>Hồi Mộng Du Tiên</DisplayName>
+      <Desc>Bạn muốn thay đổi nhạc nền thành gì?</Desc>
+      <Kind>None</Kind>   
+      <Selections>
+        <li>
+          <Display>Hồi Mộng Du Tiên</Display>
+          <OKResult><![CDATA[world:PlayBGM("Ogg/BGM/P01-1-menghuiyouxian.ogg",true);]]></OKResult>
+        </li>
+        <li>
+          <Display>Thanh Bình Lạc</Display>
+          <OKResult><![CDATA[world:PlayBGM("Ogg/BGM/P02-qingpingle.ogg",true);]]></OKResult>
+        </li>
+        <li>
+          <Display>Phượng Ca Thanh Thiên</Display>
+          <OKResult><![CDATA[world:PlayBGM("Ogg/BGM/P23-fenggeqingtian.ogg",true);]]></OKResult>
+        </li>
+        <li>
+          <Display>Ngọc Thủy Minh Sa</Display>
+          <OKResult><![CDATA[world:PlayBGM("Ogg/BGM/P24-yushuimingsha.ogg",true);]]></OKResult>
+        </li>
+        <li>
+          <Display>Dệt Mộng Hành Vân</Display>
+          <OKResult><![CDATA[world:PlayBGM("Ogg/BGM/P25-zhimengxingyun.ogg",true);]]></OKResult>
+        </li>
+        <li>
+          <Display>Thương Lãng Kiếm Phú</Display>
+          <OKResult><![CDATA[world:PlayBGM("Ogg/BGM/P26-canglangjianfu.ogg",true);]]></OKResult>
+        </li>
+        <li>
+          <Display>Thôi</Display>
+        </li>
+      </Selections>
+    </Story>
+
+    <Story Name="Story_UnlockGongWWYJ">
+      <DisplayName>Mở khóa công pháp</DisplayName>
+      <Desc>Hãy chọn công pháp muốn mở khóa. Nếu đã mở khóa, sẽ nhận được một công pháp ngẫu nhiên.</Desc>
+      <Kind>None</Kind>
+      <Selections>
+        <li>
+          <Display>Kỷ Dần Cửu Xung Đa Bảo Chân Giải</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Gong_2_Mu") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa công pháp trực hệ của Thượng Thanh Linh Bảo Thiên Tôn."));
+              me:UnLockGong("Gong_2_Mu");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Thất Sát Kiếm Quyết</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Gong_3_Jin") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa công pháp tu luyện kiếm thuật từ ma giới."));
+              me:UnLockGong("Gong_3_Jin");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Ngọc Thanh Tiên Pháp</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Gong_4_None") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa đạo thống của Nguyên Thủy Thiên Tôn để lại ở nhân gian."));
+              me:UnLockGong("Gong_4_None");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Thâu Thiên Quyết</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Gong_5_Tu") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa công pháp tuyệt địa thiên thông từ ngàn năm trước."));
+              me:UnLockGong("Gong_5_Tu");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Cửu Chuyển Kim Đan Trực Chỉ</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Gong_6_Huo") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa chân pháp trực hệ của Lão Quân, bảo điển vô thượng của ngoại đan thuật đạo môn."));
+              me:UnLockGong("Gong_6_Huo");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Thái Thượng Vong Tình Đạo</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Gong_7_Huo") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa bí pháp của Cực Thiên Cung."));
+              me:UnLockGong("Gong_7_Huo");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Thái Nguyên Ngũ Phù Vân Lục</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Gong_12_None") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa đạo thống của Kim Tiên Vân Trung Tử."));
+              me:UnLockGong("Gong_12_None");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Trang sau</Display>
+          <OKResult>
+            <![CDATA[
+            me:TriggerStory("Story_UnlockGongWWYJ2");
+            ]]>
+          </OKResult>
+        </li>
+      </Selections>
+    </Story>
+
+    <Story Name="Story_UnlockGongWWYJ2">
+      <DisplayName>Mở khóa công pháp</DisplayName>
+      <Desc>Hãy chọn công pháp muốn mở khóa. Nếu đã mở khóa, sẽ nhận được một công pháp ngẫu nhiên.</Desc>
+      <Kind>None</Kind>
+      <Selections>
+        <li>
+          <Display>Cửu Thiên Ứng Nguyên Lôi Thanh Phổ Hóa Ngọc Thư</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("God_Gong_1") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa thuật tu luyện Thần Đạo đã bị tuyệt diệt từ thời thượng cổ."));
+              me:UnLockGong("God_Gong_1");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Chư Thiên Bát Bộ Thành Tựu Pháp</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("God_Gong_2") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa thuật tu luyện Thần Đạo đã bị tuyệt diệt từ thời thượng cổ."));
+              me:UnLockGong("God_Gong_2");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>U Minh Thập Phương Thái Ất Cứu Khổ Kinh</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("God_Gong_3") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa thuật tu luyện Thần Đạo đã bị tuyệt diệt từ thời thượng cổ."));
+              me:UnLockGong("God_Gong_3");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Thái Cổ Hình Ý Lục Hợp Chân Thể</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Body_Gong_1") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa pháp luyện thể từ Thái Cổ."));
+              me:UnLockGong("Body_Gong_1");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Man Cực Kim Thân</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Body_Gong_2") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa pháp luyện thể từ Thái Cổ."));
+              me:UnLockGong("Body_Gong_2");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Yêu Tổ Thánh Thể</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Body_Gong_3") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa pháp luyện thể từ Thái Cổ."));
+              me:UnLockGong("Body_Gong_3");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Bại Diệt Tà Thể</Display>
+          <OKResult><![CDATA[
+            if world:IsGongUnLocked("Body_Gong_5") == false then
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', một luồng hào quang bảy sắc rực rỡ bốc thẳng lên trời, nhận được truyền thừa pháp luyện thể từ Thái Cổ."));
+              me:UnLockGong("Body_Gong_5");   
+            else
+              me:AddMsg(XT("[NAME] dũng cảm 'chặt tay', nhận được một môn thần thông ngẫu nhiên."));
+              me:DropEsotericCustomize(XT("Thượng Cổ Bí Thuật-"), world:RandomInt(0,6), 0, world:RandomFloat(0.75,1.5), 9, 4, XT("một lượng lớn"));
+            end
+          ]]></OKResult>
+        </li>
+        <li>
+          <Display>Trang trước</Display>
+          <OKResult>
+            <![CDATA[
+            me:TriggerStory("Story_UnlockGongWWYJ");
+            ]]>
+          </OKResult>
+        </li>
+      </Selections>
+    </Story>
+
+    <Story Name="Story_GuangShouMenTu" Parent="BaseFillingStory">
+      <DisplayName>Hội tụ hiền tài</DisplayName>
+      <Desc>Hội tụ hiền tài do [NAME] chủ trì, các môn phái lớn tề tựu, chiêu mộ đệ tử có tư chất. Một thời gian, các anh tài có chí cầu tiên vấn đạo trong thiên hạ hội tụ về đây. [NAME] theo lệnh môn phái đến tuyển chọn nhân tài ưu tú.</Desc>
+      <Selections>
+        <li>
+          <Display>Tuyển đệ tử</Display> 
+          <Tip>Danh vọng môn phái/Tu vi/Mị lực/Cách đối nhân xử thế</Tip>
+          <OKResult>
+            <![CDATA[ 
+              local nG = me:GetGLevel() * 0.1 + 0.3
+              local nC = me:GetCharisma() * 0.12 + 0.3
+              local nS = me:GetSkillLevel("SocialContact") * 0.07 + 0.3
+              local nN = 0
+              nN = 5 + math.floor(10 * nG * nC * nS)
+              nN = math.min(nN,20)
+              me:AddMsg(string.format(XT("[NAME] giương cao danh hiệu của môn phái mình, cả thành phố sôi sục. Vô số người cầu tiên chen chúc tới, [NAME] nhờ có thần thông mới sàng lọc được %s người hữu duyên đến tông môn để tiếp tục thẩm tra."), tostring(nN)));
+              me:AddJoiners(nN,20,0,10,10,10,10,10,"RANDOM");
+            ]]>
+          </OKResult>
+        </li>
+        <li>
+          <Display>Chọn rời đi</Display> 
+          <OKResult>me:AddMsg(XT("[NAME] rời khỏi hội tụ hiền tài."));</OKResult>
+        </li>
+      </Selections>
+    </Story>
+
+    <Story Name="Story_ZhuLongXuYuan">
+      <DisplayName>Cầu nguyện</DisplayName>
+      <Desc>Dưới ảnh hưởng của Thiên Đạo dị giới, Thiên Đạo của thế giới này cũng tạm thời thay đổi. Ngay cả Chúc Long, hiện thân của Âm Dương, cũng trở nên bớt điên cuồng và rất hứng thú với một loại kim loại hình tròn gọi là đồng xu đến từ dị giới. Bạn đã mang thứ này đến cho Chúc Long và nhận được một cơ hội cầu nguyện.</Desc>
+      <Kind>None</Kind>
+      <Selections>
+        <li>
+          <Display>Hy vọng có được sự giàu sang</Display>
+          <OKResult>me:TriggerStory("Story_ZhuLongXuYuan_1");</OKResult>
+        </li>
+        <li>
+          <Display>Hy vọng có được linh đan diệu dược</Display>
+          <OKResult>me:TriggerStory("Story_ZhuLongXuYuan_2");</OKResult>
+        </li>
+        <li>
+          <Display>Hy vọng có được tiên giáp linh bào</Display>
+          <OKResult>me:TriggerStory("Story_ZhuLongXuYuan_3");</OKResult>
+        </li>
+        <li>
+          <Display>Không cần, tôi kính dâng Thiên Đạo không cầu báo đáp!</Display>
+          <OKResult>me:AddMsg(XT("[NAME] tuyên bố rằng mình kính dâng Thiên Đạo, không cầu báo đáp, không cần cầu nguyện gì cả! Sau đó ung dung rời đi!"));</OKResult>
+        </li>
+      </Selections>
+    </Story>
+  </List>
+</Stories>

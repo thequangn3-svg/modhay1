@@ -1,0 +1,764 @@
+<Stories><List>	
+<Story Name="Story_Item_LunHui_MaterialBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp vật liệu bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa số lượng lớn vật liệu bí ẩn.</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp vật liệu bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_Other_Hulu997",1);
+	        me:DropAwardItem("Item_Other_Hulu998",1);
+	        me:DropAwardItem("Item_Other_Hulu999",1);
+	        me:DropAwardItem("Item_Other_Yuanbao999",1);
+	        me:DropAwardItem("Item_FunPainting999",1);
+	        me:DropAwardItem("Item_FunPoem999",1);
+	        me:DropAwardItem("Item_FunMusic999",1);
+	        me:DropAwardItem("Item_FunChess999",1);
+	        me:DropAwardItem("Item_Other_Zhen999",1);
+	        me:DropAwardItem("Item_Other_Lingluo999",1);
+	        me:DropAwardItem("Item_Other_Lingdang999",1);
+	        me:DropAwardItem("Item_Other_Shanzi999",1);
+	        me:DropAwardItem("Item_Other_Umbrella999",1);
+	        me:DropAwardItem("Item_Other_Zhong999",1);
+	        me:DropAwardItem("Item_Other_Jian999",1);
+	        me:DropAwardItem("Item_Other_Yin999",1);
+	        me:DropAwardItem("Item_Other_Ta999",1);
+	        me:DropAwardItem("Item_Other_Jin999",1);
+	        me:DropAwardItem("Item_Other_Ding999",1);
+	        me:DropAwardItem("Item_Other_Ruyi999",1);
+	        me:DropAwardItem("Item_Other_Jian998",1);
+	        me:DropAwardItem("Item_Other_Futou999",1);
+	        me:DropAwardItem("Item_Other_Jian997",1);
+	        me:DropAwardItem("Item_Other_Gong999",1);
+	        me:DropAwardItem("Item_Other_Dao999",1);
+	        me:DropAwardItem("Item_Other_Fan999",1);
+	        me:DropAwardItem("Item_Other_Zhu999",1);
+	        me:DropAwardItem("Item_Other_Qinglong01",1);
+	        me:DropAwardItem("Item_Other_Zhuque01",1);
+	        me:DropAwardItem("Item_Other_Baihu01",1);
+	        me:DropAwardItem("Item_Other_Xuanwu01",1);
+	        me:DropAwardItem("Item_Other_Juyuan01",1);
+	        me:DropAwardItem("Item_Other_Juweihu01",1);
+	        me:DropAwardItem("Item_Other_Tianzhu01",1);
+	        me:DropAwardItem("Item_Other_Xiezi01",1);
+	        me:DropAwardItem("Item_Other_Hudie01",1);
+	        me:DropAwardItem("Item_Other_Fenshen01",1);
+	        me:DropAwardItem("Item_Other_Fenshen02",1);
+	        me:DropAwardItem("Item_Other_Fenshen03",1);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+
+	<Story Name="Story_Item_LunHui_DanBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp đan dược bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa số lượng lớn đan dược bí ẩn.</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp đan dược bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_Dan_TreeEXP",50);
+	        me:DropAwardItem("Item_BasePracticeDrug",10);
+	        me:DropAwardItem("Item_Dan_DredgeQi1",50);
+	        me:DropAwardItem("Item_Dan_CureFiveElementDamage",2);
+	        me:DropAwardItem("Item_Dan_ExtremeLofty",2);
+	        me:DropAwardItem("Item_Dan_HundredRefine",2);
+	        me:DropAwardItem("Item_Dan_IncreaseLife3",2);
+	        me:DropAwardItem("Item_Dan_IncreaseLife5",2);
+	        me:DropAwardItem("Item_Dan_IncreaseNeckCountdown1",2);
+	        me:DropAwardItem("Item_Dan_SwordBall",2);
+	        me:DropAwardItem("Item_Dan_FiveBaseFromLife",2);
+	        me:DropAwardItem("Item_Dan_ReBorn",2);
+	        me:DropAwardItem("Item_Dan_IncreaseLife_Gai",500);
+	        me:DropAwardItem("Item_Dan_GreateLing",500);
+	        me:DropAwardItem("Item_Dan_GiantLing",500);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_RockBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp linh thạch bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa số lượng lớn linh thạch bí ẩn.(Ngọc Thiên Lăng, Thiên Trụ Thạch, Linh Tinh, Linh Thạch, Tinh Tủy, Huyền Thiết Quặng, Ngô Đồng Mộc, Kim Ti Mộc, Linh Mộc, Lộc Thú Bì, Phỉ Bì)</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp linh thạch bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_ExtremeJade",1000);
+	        me:DropAwardItem("Item_SkyStone",1000);
+	        me:DropAwardItem("Item_LingCrystal",20000);
+	        me:DropAwardItem("Item_LingStone",50000);
+	        me:DropAwardItem("Item_StarEssence",500);
+	        me:DropAwardItem("Item_DarksteelRock",500);
+	        me:DropAwardItem("Item_ParasolWood",500);
+	        me:DropAwardItem("Item_LingWood",500);
+	        me:DropAwardItem("Item_HardWood",500);
+	        me:DropAwardItem("Item_LuShuLeather",100);
+	        me:DropAwardItem("Item_FeiLeather",100);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_MetalBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp linh bảo bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa số lượng lớn linh bảo bí ẩn.(Kim, Mộc, Thủy, Hỏa, Thổ linh bảo, Huyền Phẫn Châu, Yêu Thú Huyết, Thiên Kiếp Chi Tức)</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp linh bảo bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_MuEssence",10);
+	        me:DropAwardItem("Item_JinEssence",10);
+	        me:DropAwardItem("Item_ShuiEssence",10);
+	        me:DropAwardItem("Item_HuoEssence",10);
+	        me:DropAwardItem("Item_TuEssence",10);
+	        me:DropAwardItem("Item_EarthEssence",10);
+	        me:DropAwardItem("Item_SoulPearl",10);
+	        me:DropAwardItem("Item_MonsterBlood",10);
+	        me:DropAwardItem("Item_ThunderAir",25);
+	        me:DropAwardItem("Item_BossFeng_HongYu",1);
+	        me:DropAwardItem("Item_BossLong_NiLin",1);
+	        me:DropAwardItem("Item_BossZhuLong_LongYu",1);
+	        me:DropAwardItem("Item_BossFeng_FengYin",1);
+	        me:DropAwardItem("Item_BossZhuLong_FengYin",1);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_SoulBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp linh tài bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa số lượng lớn linh tài bí ẩn.(U Phách, Ninh Phách, Linh Phách, Linh Tinh Gạch, Thiên Trụ Thạch Gạch, Tinh Tủy Đĩnh, Linh Mộc Liệu, Ngô Đồng Mộc Liệu, Kim Ti Mộc Liệu)</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp linh tài bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_SoulCrystalYou",200);
+	        me:DropAwardItem("Item_SoulCrystalNing",200);
+	        me:DropAwardItem("Item_SoulCrystalLing",200);
+	        me:DropAwardItem("Item_LingCrystalBlock",50000);
+	        me:DropAwardItem("Item_SkyStoneBlock",25000);
+	        me:DropAwardItem("Item_StarEssenceBlock",2500);
+	        me:DropAwardItem("Item_LingWoodBlock",5000);
+	        me:DropAwardItem("Item_ParasolWoodBlock",5000);
+	        me:DropAwardItem("Item_HardWoodBlock",5000);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_BookBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp bảo điển bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa số lượng lớn bảo điển bí ẩn.(Bảo Điển Niu Bi, Ngọc Hán Niu Bi, Đan Phương Niu Bi, Đồ Sách Niu Bi, Phi Long Thám Vân Thủ, Thánh Linh Tụy, Đại Bảo Kiện)</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp bảo điển bí ẩn, lấy ra những vật phẩm bên trong.(Bảo Điển Niu Bi, Ngọc Hán Niu Bi, Đan Phương Niu Bi, Đồ Sách Niu Bi, Phi Long Thám Vân Thủ, Thánh Linh Tụy)");
+	        me:DropEsoteric("Custom_Esoterica_NiuBi");
+	        me:DropEsoteric("SpellEsoterica_Niubi");
+	        me:DropEsoteric("DF_Esoterica_NiuBi");
+            me:DropEsoteric("TC_Esoterica_NiuBi");
+            me:DropEsoteric("Magic_Esoterica_FLTYS");
+            me:DropEsoteric("Magic_Esoterica_FBLC");
+            me:DropEsoteric("Magic_Esoterica_DBJ");
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_GongBox1" Parent="BaseFillingStory">
+		<DisplayName>Hộp Thái Hòa Thập Lục Động Thiên</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Thái Hòa Thập Lục Động Thiên.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Thái Hòa Thập Lục Động Thiên, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong1_Esoterica_1");
+				me:DropEsoteric("Gong1_Esoterica_2");
+				me:DropEsoteric("Gong1_Esoterica_3");
+				me:DropEsoteric("Gong1_Esoterica_4");
+				me:DropEsoteric("Gong1_Esoterica_5");
+				me:DropEsoteric("Gong1_Esoterica_6");
+				me:DropEsoteric("Gong1_Esoterica_7");
+				me:DropEsoteric("Gong1_Esoterica_8");
+				me:DropEsoteric("Gong1_Esoterica_9");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox2" Parent="BaseFillingStory">
+		<DisplayName>Hộp Kỷ Dần Cửu Xung Đa Bảo Chân Giải</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Kỷ Dần Cửu Xung Đa Bảo Chân Giải.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Kỷ Dần Cửu Xung Đa Bảo Chân Giải, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong2_Esoterica_1");
+				me:DropEsoteric("Gong2_Esoterica_2");
+				me:DropEsoteric("Gong2_Esoterica_3");
+				me:DropEsoteric("Gong2_Esoterica_4");
+				me:DropEsoteric("Gong2_Esoterica_5");
+				me:DropEsoteric("Gong2_Esoterica_6");
+				me:DropEsoteric("Gong2_Esoterica_7");
+				me:DropEsoteric("Gong2_Esoterica_8");
+				me:DropEsoteric("Gong2_Esoterica_9");
+				me:DropEsoteric("Gong2_Esoterica_10");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox3" Parent="BaseFillingStory">
+		<DisplayName>Hộp Thất Sát Kiếm Quyết</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Thất Sát Kiếm Quyết.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Thất Sát Kiếm Quyết, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong3_Esoterica_1");
+				me:DropEsoteric("Gong3_Esoterica_2");
+				me:DropEsoteric("Gong3_Esoterica_3");
+				me:DropEsoteric("Gong3_Esoterica_4");
+				me:DropEsoteric("Gong3_Esoterica_5");
+				me:DropEsoteric("Gong3_Esoterica_6");
+				me:DropEsoteric("Gong3_Esoterica_7");
+				me:DropEsoteric("Gong3_Esoterica_8");
+				me:DropEsoteric("Gong3_Esoterica_9");
+				me:DropEsoteric("Gong3_Esoterica_10");
+				me:DropEsoteric("Gong3_Esoterica_11");
+				me:DropEsoteric("Gong3_Esoterica_12");
+				me:DropEsoteric("Gong3_Esoterica_13");
+				me:DropEsoteric("Gong3_Esoterica_14");
+				me:DropEsoteric("Gong3_Esoterica_15");
+				me:DropEsoteric("Gong3_Esoterica_16");
+				me:DropEsoteric("Gong3_Esoterica_17");
+				me:DropEsoteric("Gong3_Esoterica_18");
+				me:DropEsoteric("Gong3_Esoterica_19");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox4" Parent="BaseFillingStory">
+		<DisplayName>Hộp Ngọc Thanh Tiên Pháp</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Ngọc Thanh Tiên Pháp.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Ngọc Thanh Tiên Pháp, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong4_Esoterica_1");
+				me:DropEsoteric("Gong4_Esoterica_2");
+				me:DropEsoteric("Gong4_Esoterica_3");
+				me:DropEsoteric("Gong4_Esoterica_4");
+				me:DropEsoteric("Gong4_Esoterica_5");
+				me:DropEsoteric("Gong4_Esoterica_6");
+				me:DropEsoteric("Gong4_Esoterica_7");
+				me:DropEsoteric("Gong4_Esoterica_8");
+				me:DropEsoteric("Gong4_Esoterica_9");
+				me:DropEsoteric("Gong4_Esoterica_10");
+				me:DropEsoteric("Gong4_Esoterica_11");
+				me:DropEsoteric("Gong4_Esoterica_12");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox5" Parent="BaseFillingStory">
+		<DisplayName>Hộp Thâu Thiên Quyết</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Thâu Thiên Quyết.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Thâu Thiên Quyết, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong5_Esoterica_1");
+				me:DropEsoteric("Gong5_Esoterica_2");
+				me:DropEsoteric("Gong5_Esoterica_3");
+				me:DropEsoteric("Gong5_Esoterica_4");
+				me:DropEsoteric("Gong5_Esoterica_5");
+				me:DropEsoteric("Gong5_Esoterica_6");
+				me:DropEsoteric("Gong5_Esoterica_7");
+				me:DropEsoteric("Gong5_Esoterica_8");
+				me:DropEsoteric("Gong5_Esoterica_9");
+				me:DropEsoteric("Gong5_Esoterica_10");
+				me:DropEsoteric("Gong5_Esoterica_11");
+				me:DropEsoteric("Gong5_Esoterica_12");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox6" Parent="BaseFillingStory">
+		<DisplayName>Hộp Cửu Chuyển Kim Đan Trực Chỉ</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Cửu Chuyển Kim Đan Trực Chỉ.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Cửu Chuyển Kim Đan Trực Chỉ, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong6_Esoterica_1");
+				me:DropEsoteric("Gong6_Esoterica_2");
+				me:DropEsoteric("Gong6_Esoterica_3");
+				me:DropEsoteric("Gong6_Esoterica_4");
+				me:DropEsoteric("Gong6_Esoterica_5");
+				me:DropEsoteric("Gong6_Esoterica_6");
+				me:DropEsoteric("Gong6_Esoterica_7");
+				me:DropEsoteric("Gong6_Esoterica_8");
+				me:DropEsoteric("Gong6_Esoterica_9");
+				me:DropEsoteric("Gong6_Esoterica_10");
+				me:DropEsoteric("Gong6_Esoterica_11");
+				me:DropEsoteric("Gong6_Esoterica_12");
+				me:DropEsoteric("Gong6_Esoterica_13");
+				me:DropEsoteric("Gong6_Esoterica_14");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox7" Parent="BaseFillingStory">
+		<DisplayName>Hộp Thái Thượng Vong Tình Đạo</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Thái Thượng Vong Tình Đạo.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Thái Thượng Vong Tình Đạo, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong7_Esoterica_1");
+				me:DropEsoteric("Gong7_Esoterica_2");
+				me:DropEsoteric("Gong7_Esoterica_3");
+				me:DropEsoteric("Gong7_Esoterica_4");
+				me:DropEsoteric("Gong7_Esoterica_5");
+				me:DropEsoteric("Gong7_Esoterica_6");
+				me:DropEsoteric("Gong7_Esoterica_7");
+				me:DropEsoteric("Gong7_Esoterica_8");
+				me:DropEsoteric("Gong7_Esoterica_9");
+				me:DropEsoteric("Gong7_Esoterica_10");
+				me:DropEsoteric("Gong7_Esoterica_11");
+				me:DropEsoteric("Gong7_Esoterica_12");
+				me:DropEsoteric("Gong7_Esoterica_13");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox8" Parent="BaseFillingStory">
+		<DisplayName>Hộp Bắc Đẩu Động Tâm Kiếp Pháp</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Bắc Đẩu Động Tâm Kiếp Pháp.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Bắc Đẩu Động Tâm Kiếp Pháp, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong8_Esoterica_1");
+				me:DropEsoteric("Gong8_Esoterica_2");
+				me:DropEsoteric("Gong8_Esoterica_3");
+				me:DropEsoteric("Gong8_Esoterica_4");
+				me:DropEsoteric("Gong8_Esoterica_5");
+				me:DropEsoteric("Gong8_Esoterica_6");
+				me:DropEsoteric("Gong8_Esoterica_7");
+				me:DropEsoteric("Gong8_Esoterica_8");
+				me:DropEsoteric("Gong8_Esoterica_9");
+				me:DropEsoteric("Gong8_Esoterica_10");
+				me:DropEsoteric("Gong8_Esoterica_11");
+				me:DropEsoteric("Gong8_Esoterica_12");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox9" Parent="BaseFillingStory">
+		<DisplayName>Hộp Trường Sinh Lục Đạo Luân Hồi Kinh</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Trường Sinh Lục Đạo Luân Hồi Kinh.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Trường Sinh Lục Đạo Luân Hồi Kinh, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong9_Esoterica_1");
+				me:DropEsoteric("Gong9_Esoterica_2");
+				me:DropEsoteric("Gong9_Esoterica_3");
+				me:DropEsoteric("Gong9_Esoterica_4");
+				me:DropEsoteric("Gong9_Esoterica_5");
+				me:DropEsoteric("Gong9_Esoterica_6");
+				me:DropEsoteric("Gong9_Esoterica_7");
+				me:DropEsoteric("Gong9_Esoterica_8");
+				me:DropEsoteric("Gong9_Esoterica_9");
+				me:DropEsoteric("Gong9_Esoterica_10");
+				me:DropEsoteric("Gong9_Esoterica_11");
+				me:DropEsoteric("Gong9_Esoterica_12");
+				me:DropEsoteric("Gong9_Esoterica_13");
+				me:DropEsoteric("Gong9_Esoterica_14");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox10" Parent="BaseFillingStory">
+		<DisplayName>Hộp Tam Dương Tam Muội Bính Đinh Luyện Hỏa Quyết</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Tam Dương Tam Muội Bính Đinh Luyện Hỏa Quyết.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Tam Dương Tam Muội Bính Đinh Luyện Hỏa Quyết, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong10_Esoterica_1");
+				me:DropEsoteric("Gong10_Esoterica_2");
+				me:DropEsoteric("Gong10_Esoterica_3");
+				me:DropEsoteric("Gong10_Esoterica_4");
+				me:DropEsoteric("Gong10_Esoterica_5");
+				me:DropEsoteric("Gong10_Esoterica_6");
+				me:DropEsoteric("Gong10_Esoterica_7");
+				me:DropEsoteric("Gong10_Esoterica_8");
+				me:DropEsoteric("Gong10_Esoterica_9");
+				me:DropEsoteric("Gong10_Esoterica_10");
+				me:DropEsoteric("Gong10_Esoterica_11");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_GongBox11" Parent="BaseFillingStory">
+		<DisplayName>Hộp Quỳ Hoa Luyện Thần Đại Pháp</DisplayName>
+		<Desc>Tất cả công pháp bí tịch của Quỳ Hoa Luyện Thần Đại Pháp.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp Quỳ Hoa Luyện Thần Đại Pháp, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Gong11_Esoterica_1");
+				me:DropEsoteric("Gong11_Esoterica_2");
+				me:DropEsoteric("Gong11_Esoterica_3");
+				me:DropEsoteric("Gong11_Esoterica_4");
+				me:DropEsoteric("Gong11_Esoterica_5");
+				me:DropEsoteric("Gong11_Esoterica_6");
+				me:DropEsoteric("Gong11_Esoterica_7");
+				me:DropEsoteric("Gong11_Esoterica_8");
+				me:DropEsoteric("Gong11_Esoterica_9");
+				me:DropEsoteric("Gong11_Esoterica_10");
+				me:DropEsoteric("Gong11_Esoterica_12");
+				me:DropEsoteric("Gong11_Esoterica_13");
+				me:DropEsoteric("Gong11_Esoterica_14");
+				me:DropEsoteric("Gong11_Esoterica_15");
+				me:DropEsoteric("Gong11_Esoterica_16");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Item_LunHui_MagicBox" Parent="BaseFillingStory">
+		<DisplayName>Hộp thần thông bí ẩn</DisplayName>
+		<Desc>Bí tịch công pháp thần thông thực dụng.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Mở</Display>
+				<OKResult>
+				<![CDATA[	
+				me:AddMsg("[NAME] mở Hộp thần thông bí ẩn, lấy ra những vật phẩm bên trong.");
+				me:DropEsoteric("Magic_BuildBody_1");
+				me:DropEsoteric("Magic_AbsorbLing_Item_1");
+				me:DropEsoteric("Magic_Healing_Damage_1");
+				me:DropEsoteric("SeachSoul");
+				me:DropEsoteric("Magic_SoulCrystalLingPowerUp");
+				me:DropEsoteric("Magic_SoulCrystalYouPowerUp");
+				me:DropEsoteric("Magic_RebornSelf");
+				me:DropEsoteric("Gong1_Esoterica_8");
+				me:DropEsoteric("Gong1_Esoterica_9");
+				me:DropEsoteric("Magic_AbsorbLing_Thing_1");
+				story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+	<Story Name="Story_Item_LunHui_MiBaoBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp bí bảo bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa tất cả bí bảo linh thai của các đại năng viễn cổ.</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp bí bảo bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_MiBao_WuDuZhuXianSword",1);
+	        me:DropAwardItem("Item_MiBao_BaiLingZhanXianSword",1);
+	        me:DropAwardItem("Item_MiBao_ShiErShaShenMoLingSha",1);
+	        me:DropAwardItem("Item_MiBao_TianMoHuaXueShenDao",1);
+	        me:DropAwardItem("Item_MiBao_YinHunZhu",1);
+	        me:DropAwardItem("Item_MiBao_JiuTianYuanYangChi",1);
+	        me:DropAwardItem("Item_MiBao_LongXinYinYangGui",1);
+	        me:DropAwardItem("Item_MiBao_DaiShenZhu",1);
+	        me:DropAwardItem("Item_MiBao_QiJueShenZhen",1);
+	        me:DropAwardItem("Item_MiBao_XiXingShenSuo",1);
+	        me:DropAwardItem("Item_MiBao_TaiYiFenGuangJian",1);
+	        me:DropAwardItem("Item_MiBao_WuqiLeiFu",1);
+	        me:DropAwardItem("Item_MiBao_JinFabao",1);
+	        me:DropAwardItem("Item_MiBao_MuFabao",1);
+	        me:DropAwardItem("Item_MiBao_ShuiFabao",1);
+	        me:DropAwardItem("Item_MiBao_HuoFabao",1);
+	        me:DropAwardItem("Item_MiBao_TuFabao",1);
+	        me:DropAwardItem("Item_MiBao_JinLianShenZuo",1);
+	        me:DropAwardItem("Item_MiBao_TunLingShenJian",1);
+	        me:DropAwardItem("Item_MiBao_ShenNongDing",1);
+	        me:DropAwardItem("Item_MiBao_QingNingFeiYu",1);
+	        me:DropAwardItem("Item_MiBao_YuanShenXinJian",1);
+	        me:DropAwardItem("Item_MiBao_ZhuXianJian",1);
+	        me:DropAwardItem("Item_MiBao_LuXianJian",1);
+	        me:DropAwardItem("Item_MiBao_XianXianJian",1);
+	        me:DropAwardItem("Item_MiBao_JueXianJian",1);
+	        me:DropAwardItem("Item_MiBao_TianLangDing",1);
+	        me:DropAwardItem("Item_MiBao_TianShu",1);
+	        me:DropAwardItem("Item_MiBao_TianQuan",1);
+	        me:DropAwardItem("Item_MiBao_TianJi",1);
+	        me:DropAwardItem("Item_MiBao_TianXuan",1);
+	        me:DropAwardItem("Item_MiBao_YuHeng",1);
+	        me:DropAwardItem("Item_MiBao_KaiYang",1);
+	        me:DropAwardItem("Item_MiBao_YaoGuang",1);
+	        me:DropAwardItem("Item_MiBao_KuiHuaShenJian",1);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_ZhenTuBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp trận đồ bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa tất cả trận đồ của các đại năng viễn cổ.</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp trận đồ bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_MiBao_ZhuXianZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_QiXingZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_TianDiWuFangZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_LiuYuZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_LongXingZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_FengHunZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_YinYangZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_SanYinZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_BaMenZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_ShenMuZhenTu",1);
+	        me:DropAwardItem("Item_MiBao_WuYueZhenTu",1);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_WonderBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp kỳ quan bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa tất cả kỳ quan của các môn phái lớn.</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp kỳ quan bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_Wonder_BaBaoGongDe",1);
+	        me:DropAwardItem("Item_Wonder_WanDaoZunFaZuo",1);
+	        me:DropAwardItem("Item_Wonder_QiQingQingTongShu",1);
+	        me:DropAwardItem("Item_Wonder_ZhouTianXingDouPan",1);
+	        me:DropAwardItem("Item_Wonder_WuLongXuanJinTa",1);
+	        me:DropAwardItem("Item_Wonder_ShuShanJianChi",1);
+	        me:DropAwardItem("Item_Wonder_LingYuFeng",1);
+	        me:DropAwardItem("Item_Wonder_WanGuXieFaTan",1);
+	        me:DropAwardItem("Item_Wonder_XuanCiTianKeng",1);
+	        me:DropAwardItem("Item_Wonder_QiShaShenBei",1);
+	        me:DropAwardItem("Item_Wonder_XuanYinShengQuan",1);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_ClothesBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp pháp y bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa các loại pháp y thần kỳ.</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+	        me:AddMsg("[NAME] mở Hộp pháp y bí ẩn, lấy ra những vật phẩm bên trong.");
+	        me:DropAwardItem("Item_WRJ_SP_Clothes1",5,"Item_SPStuffCategories",-1,1);
+            me:DropAwardItem("Item_WRJ_SP_Clothes2",5,"Item_SPStuffCategories",-1,1);
+            me:DropAwardItem("Item_WRJ_SP_Trousers1",5,"Item_SPStuffCategories",-1,1);
+            me:DropAwardItem("Item_WRJ_SP_Trousers2",5,"Item_SPStuffCategories",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes1",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers1",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes2",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers2",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes3",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers3",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes4",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers4",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes5",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers5",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes7",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers7",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes9",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers9",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes6",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers6",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes8",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers8",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Clothes10",1,"Item_SPStuffCategories_1",-1,1);
+          	me:DropAwardItem("Item_SP_Trousers10",1,"Item_SPStuffCategories_1",-1,1);
+	        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_CapeBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp áo choàng bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa tất cả áo choàng của các đại năng viễn cổ.</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+		        me:AddMsg("[NAME] mở Hộp áo choàng bí ẩn, lấy ra những vật phẩm bên trong.");
+		        me:DropAwardItem("Item_Cape_Sp1",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp2",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp3",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp4",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp5",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp6",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp7",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp8",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp9",1,"Item_SPStuffCategories_1",-1,1);
+		        me:DropAwardItem("Item_Cape_Sp10",1,"Item_SPStuffCategories_1",-1,1);
+		        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	<Story Name="Story_Item_LunHui_HorseBox" Parent="BaseFillingStory">
+	    <DisplayName>Hộp linh khế bí ẩn</DisplayName>
+	    <Desc>Một chiếc hộp bí ẩn từ dị giới, bên trong chứa tất cả linh khế của các đại năng viễn cổ.</Desc>
+	    <Kind>None</Kind>
+	    <Selections>
+	      <li>
+	        <Display>Mở</Display>
+	        <OKResult>
+	        <![CDATA[ 
+		        me:AddMsg("[NAME] mở Hộp linh khế bí ẩn, lấy ra những vật phẩm bên trong.");
+		        me:DropAwardItem("Item_HorseFromJY_Panda",1);
+		        me:DropAwardItem("Item_HorseFromJY_Rabbit",1);
+		        me:DropAwardItem("Item_HorseFromJY_Chicken",1);
+		        me:DropAwardItem("Item_HorseFromJY_Wolf",1);
+		        me:DropAwardItem("Item_HorseFromJY_Snake",1);
+		        me:DropAwardItem("Item_HorseFromJY_Boar",1);
+		        me:DropAwardItem("Item_HorseFromJY_Bear",1);
+		        me:DropAwardItem("Item_HorseFromJY_Frog",1);
+		        me:DropAwardItem("Item_HorseFromJY_Turtle",1);
+		        me:DropAwardItem("Item_HorseFromJY_Cat",1);
+		        me:DropAwardItem("Item_HorseFromJY_Cattle",1);
+		        me:DropAwardItem("Item_HorseFromLuShu",1);
+		        me:DropAwardItem("Item_HorseFromFei",1);
+		        story:RemoveBindItem();
+	        ]]>   
+	        </OKResult>
+	      </li>
+	    </Selections>
+  	</Story>
+
+  	
+
+</List></Stories>

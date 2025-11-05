@@ -1,0 +1,156 @@
+<Esotericas>
+	<List>
+		<Esoterica Name="DanFang_TongYong">
+			<DisplayName>Yếu Lược Chân Đan</DisplayName>
+			<Desc>Một tác phẩm ghi lại các phương pháp luyện chế đan dược thường thấy trong giới tu hành.</Desc>
+			<Element>Jin</Element>
+			<Exp>123</Exp>
+			<EffectDesc>[size=10][color=#D06508]Các công dụng mạnh mẽ khác nhau[/color][/size]</EffectDesc>
+			<Skills>
+				<li>TSkillSkill</li>
+			</Skills>
+			<Dans>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+			</Dans>
+			<Places>
+				<li>Place_KunLun1</li>
+			</Places>
+			<Secrets>
+				<li>4</li>
+			</Secrets>
+			<Flags></Flags>
+			<Modifier>Dissatisfaction</Modifier>	
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_1">
+			<DisplayName>Chân · Tiên Thiên Cương Khí</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>0</StarLevel>
+			<Difficulty>3</Difficulty>
+			<Desc>Pháp thuật nhập môn của người tu hành, chỉ cần ngưng tụ chân khí vào lòng bàn tay và phát ra về phía mục tiêu.</Desc>
+			<GLevel>Qi</GLevel>
+			<Element>None</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Tiên Thiên Cương Khí[/color][/size]</EffectDesc>
+			<Skills>
+				<li>DamageSkill_WWYJ_1</li>
+			</Skills>
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_2">
+			<DisplayName>Chân · Thuần Chất Dương Viêm</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>0</StarLevel>
+			<Difficulty>3</Difficulty>
+			<Desc>Điều động linh năng hệ hỏa tinh khiết nhất trong trời đất, đốt cháy mục tiêu một cách dữ dội.</Desc>
+			<GLevel>Dan1</GLevel>
+			<Element>Huo</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Thuần Chất Dương Viêm[/color][/size]</EffectDesc>
+			<Skills>
+				<li>DamageSkill_WWYJ_2</li>
+			</Skills>
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_3">
+			<DisplayName>Chân · Canh Kim Thần Lôi</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>0</StarLevel>
+			<Difficulty>3</Difficulty>
+			<Desc>Điều động linh năng hệ kim trong trời đất, hóa thành Canh Kim Thần Lôi tấn công mục tiêu.</Desc>
+			<GLevel>Dan2</GLevel>
+			<Element>Jin</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Canh Kim Thần Lôi[/color][/size]</EffectDesc>
+			<Skills>
+				<li>DamageSkill_WWYJ_3</li>
+			</Skills>
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_4">
+			<DisplayName>Chân · Diệt Tuyệt Thần Quang</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>9</Difficulty>
+			<Desc>Phát ra một luồng thần quang cực nhanh để hủy diệt nguyên thần của mục tiêu.</Desc>
+			<GLevel>Dan2</GLevel>
+			<Element>None</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Diệt Tuyệt Thần Quang[/color][/size]</EffectDesc>
+			<Skills>
+				<li>DamageSkill_WWYJ_4</li>
+			</Skills>
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_5">
+			<DisplayName>Chân · Bắc Cực Kiếm Sát</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>1</StarLevel>
+			<Difficulty>6</Difficulty>
+			<Desc>Cộng hưởng nguyên thần bản thân với pháp bảo, tăng mạnh uy lực của pháp bảo.</Desc>
+			<GLevel>Dan2</GLevel>
+			<Element>Jin</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Bắc Cực Kiếm Sát[/color][/size]</EffectDesc>
+			<Skills>
+				<li>FabaoSkill_WWYJ_1</li>
+			</Skills>
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_6">
+			<DisplayName>Chân · Thái Hư Thần Lôi</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>8</Difficulty>
+			<Desc>Dẫn động Hỗn Nguyên Thái Hư Thần Lôi, gây sát thương lớn cho tất cả mục tiêu kẻ địch.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Thái Hư Thần Lôi[/color][/size]</EffectDesc>
+			<Skills>
+				<li>DamageSkill_WWYJ_5</li>
+			</Skills>
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_7">
+			<DisplayName>Chân · Nghịch Chuyển Luân Hồi</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>1</StarLevel>
+			<Difficulty>6</Difficulty>
+			<Desc>Vận dụng lực luân hồi, khôi phục linh khí của bản thân một cách đáng kể.</Desc>
+			<GLevel>God</GLevel>
+			<Element>Mu</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Nghịch Chuyển Luân Hồi[/color][/size]</EffectDesc>
+			<Skills>
+				<li>HealthSkill_WWYJ_1</li>
+			</Skills>
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_8">
+			<DisplayName>Chân · Phần Nhật Chân Pháp</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>1</StarLevel>
+			<Difficulty>6</Difficulty>
+			<Desc>Đốt cháy tiểu vũ trụ, tăng mạnh sát thương pháp thuật.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Phần Nhật Chân Pháp[/color][/size]</EffectDesc>
+			<Skills>
+				<li>HealthSkill_WWYJ_1</li>
+			</Skills>
+		</Esoterica>
+		<Esoterica Name="FightSkill_WWYJ_Esoterica_9">
+			<DisplayName>Chân · Thái Hư Thần Thuẫn</DisplayName>
+			<Icon>res/Sprs/ui/icon_shufa</Icon>
+			<StarLevel>1</StarLevel>
+			<Difficulty>6</Difficulty>
+			<Desc>Tập hợp lực Thái Hư bảo vệ toàn thân, tăng mạnh lá chắn phòng thủ.</Desc>
+			<GLevel>God</GLevel>
+			<Element>Tu</Element>
+			<Type>Skill</Type>
+			<EffectDesc>[size=10][color=#D06508]Học được bí thuật: Chân · Thái Hư Thần Thuẫn[/color][/size]</EffectDesc>
+			<Skills>
+				<li>HealthSkill_WWYJ_1</li>
+			</Skills>
+		</Esoterica>
+	</List>
+</Esotericas>

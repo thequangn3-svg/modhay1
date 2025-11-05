@@ -1,0 +1,57 @@
+<ThingDefs>
+	<List>
+		<ThingDef Type="Item" Name="Item_WRJ_SP_Trousers1" Parent="TrousersBase">
+			<ThingName>Quần Thuần Dương</ThingName>
+			<TexPath>res/Sprs/object/object_huafukuzi01</TexPath>
+			<MaxStack>1</MaxStack>
+			<Desc>Pháp y ngưng tụ thuần dương chi lực, khi mặc có thể tăng cấp độ các kỹ năng, giảm sát thương ngũ hành một cách hiệu quả và có thể giúp người mặc cưỡi gió mà đi, vô cùng huyền diệu.</Desc>
+			<Rate>12</Rate>
+			<Beauty>15</Beauty>
+			<MaxHitPoints>300</MaxHitPoints>
+			<Flammability>
+				<Flammability>-1</Flammability>
+				<FlameSpawnThingDef></FlameSpawnThingDef>
+				<FlameSpawnChance>0</FlameSpawnChance>
+				<BurningPoint>1000</BurningPoint>
+			</Flammability>
+			<Item Lable="Trousers">
+				<NotRandom>1</NotRandom>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<Quality>100</Quality>
+					<ArtDesc></ArtDesc>
+					<StuffCategories>
+						<Stuff name="SPStuffCategories"/>
+					</StuffCategories>
+					<CostStuffCount>1</CostStuffCount>
+				</BeMade>
+				<Equip>
+					<NeedSex>Male</NeedSex>
+					<ModelID>8</ModelID>
+					<TemperatureMaxAdd>250</TemperatureMaxAdd>
+					<TemperatureMinAdd>-100</TemperatureMinAdd>
+					<ToolModifier>Modifier_Item_WRJ_SP_Trousers1</ToolModifier>
+				</Equip>
+				<Rot>
+					<RotSpeed>0</RotSpeed>
+					<DaysToRotStart>0</DaysToRotStart>
+					<TempMin>0</TempMin>
+					<LingMax>0</LingMax>
+				</Rot>
+			</Item>
+		</ThingDef>
+		
+		<ThingDef Type="Item" Name="Item_WRJ_SP_Trousers2" Parent="Item_WRJ_SP_Trousers1">
+			<ThingName>Quần Áo Hỏa Hoán</ThingName>
+			<TexPath>res/Sprs/object/object_huafukuzi01</TexPath>
+			<Desc>Pháp y được may từ da của dị thú Hỏa Quang Thử, khi mặc có thể tăng cấp độ các kỹ năng, giảm sát thương thuộc tính hỏa một cách hiệu quả và có thể giúp người mặc cưỡi gió mà đi, vô cùng huyền diệu.</Desc>
+			<Item Lable="Trousers">
+				<Equip>
+					<NeedSex>Female</NeedSex>
+					<ModelID>7</ModelID>
+					<ToolModifier>Modifier_Item_WRJ_SP_Trousers2</ToolModifier>
+				</Equip>
+			</Item>
+		</ThingDef>
+	</List>
+</ThingDefs>

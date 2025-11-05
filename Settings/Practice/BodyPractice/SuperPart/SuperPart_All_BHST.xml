@@ -1,0 +1,161 @@
+<BPSuperPartDefs>
+	<List>
+		<Def Name="SuperPart_DDFT_BHQ">
+			<Prefix>Bá Hoàng</Prefix>
+			<Suffix>Thần Quyền</Suffix>
+			<Desc>Đại Đạo Phù Đồ Quyết đã tu luyện đại thành, giúp tăng đáng kể uy lực tấn công cơ bản.</Desc>
+			<EquptAdvise>Attack</EquptAdvise>
+			<AtkAni></AtkAni>
+			<DefAni></DefAni>
+			<AtkEffect></AtkEffect>
+			<DefEffect></DefEffect>
+			<Parts>
+				<li Name="Heart">
+					<Labels>
+						<li Name="QuenchingLabel_Lv0_Heart" Levels="11,33,55,77,99"/>
+					</Labels>
+				</li>
+			</Parts>
+			<Levels>
+				<li>
+					<Title>Đệ nhất trọng</Title>
+					<Desc>Tăng nhẹ tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="20"/>
+						<li Name="RecoverQi" BAddV="20"/>
+					</SuperPartProperties>
+				</li>
+				<li>
+					<Title>Đệ nhị trọng</Title>
+					<Desc>Tăng trung bình tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="40"/>
+						<li Name="RecoverQi" BAddV="40"/>
+					</SuperPartProperties>
+				</li>
+				<li>
+					<Title>Đệ tam trọng</Title>
+					<Desc>Tăng nhiều tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="60"/>
+						<li Name="RecoverQi" BAddV="60"/>
+					</SuperPartProperties>
+				</li>
+				<li>
+					<Title>Đệ tứ trọng</Title>
+					<Desc>Tăng cực lớn tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="80"/>
+						<li Name="RecoverQi" BAddV="80"/>
+					</SuperPartProperties>
+				</li>
+				<li>
+					<Title>Đệ ngũ trọng</Title>
+					<Desc>Tăng siêu lớn tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="100"/>
+						<li Name="RecoverQi" BAddV="100"/>
+					</SuperPartProperties>
+				</li>
+			</Levels>
+		</Def>
+		
+		<Def Name="SuperPart_DDFT_HSST">
+			<Prefix>Hoang Thần Thánh</Prefix>
+			<Suffix>Thể</Suffix>
+			<Desc>Đại Đạo Phù Đồ Quyết đã tu luyện đại thành, giúp tăng đáng kể tốc độ hồi phục Chân Khí.</Desc>
+			<EquptAdvise>Effect</EquptAdvise>
+			<AtkAni></AtkAni>
+			<DefAni></DefAni>
+			<AtkEffect></AtkEffect>
+			<DefEffect></DefEffect>
+			<Parts>
+				<li Name="Heart">
+					<Labels>
+						<li Name="QuenchingLabel_Lv0_Heart" Levels="11,33,55,77,99"/>
+					</Labels>
+				</li>
+			</Parts>
+			<Levels>
+				<li>
+					<Title>Đệ nhất trọng</Title>
+					<Desc>Tăng nhẹ tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="20"/>
+						<li Name="RecoverQi" BAddV="20"/>
+					</SuperPartProperties>
+				</li>
+				<li>
+					<Title>Đệ nhị trọng</Title>
+					<Desc>Tăng trung bình tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="40"/>
+						<li Name="RecoverQi" BAddV="40"/>
+					</SuperPartProperties>
+				</li>
+				<li>
+					<Title>Đệ tam trọng</Title>
+					<Desc>Tăng nhiều tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="60"/>
+						<li Name="RecoverQi" BAddV="60"/>
+					</SuperPartProperties>
+				</li>
+				<li>
+					<Title>Đệ tứ trọng</Title>
+					<Desc>Tăng cực lớn tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="80"/>
+						<li Name="RecoverQi" BAddV="80"/>
+					</SuperPartProperties>
+				</li>
+				<li>
+					<Title>Đệ ngũ trọng</Title>
+					<Desc>Tăng siêu lớn tốc độ hồi phục Chân Khí của bí thể</Desc>
+					<Modifier></Modifier>
+					<SuperPartProperties>
+						<li Name="RecoverQi" AddV="100"/>
+						<li Name="RecoverQi" BAddV="100"/>
+					</SuperPartProperties>
+				</li>
+			</Levels>
+		</Def>
+		
+		
+		<Def Name="SuperPart_DDFT_9">
+			<Prefix>Bá Hoàng</Prefix>
+			<Suffix>Chiến Ý</Suffix>
+			<Desc>Thông qua việc tôi luyện đại não, khi người luyện thể tập trung ý niệm có thể tiến vào trạng thái cuồng chiến, giúp tăng đáng kể khả năng tấn công.</Desc>
+			<EquptAdvise>Effect</EquptAdvise>
+			<AtkAni></AtkAni>
+			<DefAni></DefAni>
+			<AtkEffect></AtkEffect>
+			<DefEffect></DefEffect>
+			<Parts>
+				<li Name="Brain">
+					<Labels>
+						<li Name="QuenchingLabel_Lv0_Brain" Levels="99"/>
+					</Labels>
+				</li>
+			</Parts>
+			<Levels>
+				<li>
+					<Title>Đệ nhất trọng</Title>
+					<Desc>Mở khóa thế chiến đấu: Bá Hoàng Chiến Ý</Desc>
+					<UnLockAttitude>
+						<li>BPAttitudes_BaHuang</li>
+					</UnLockAttitude>
+				</li>
+			</Levels>
+		</Def>
+	</List>
+</BPSuperPartDefs>

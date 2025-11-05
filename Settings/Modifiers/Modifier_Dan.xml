@@ -1,0 +1,105 @@
+<ModifierDefs>
+	<List>
+		<Modifier Name="Dan_IncreaseLife_Gai" Type="Normal">
+			<DisplayName>Đại Thánh Đan</DisplayName>
+			<Desc>Tăng thêm 180 năm tuổi thọ, giảm 10 điểm thiên khiển, giảm 50 điểm đạo hạnh, tăng 1000 điểm linh khí căn bản và 100% linh khí căn bản.</Desc>
+			<MaxStack>0</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Properties>
+				<li Name="MaxAge" AddV="180"/>
+				<li Name="GodPenaltyAddV" AddV="-10"/>
+				<li Name="AbilityLvAddV" AddV="-50"/>
+				<li Name="NpcLingMaxValue" BAddP="1"/>
+				<li Name="NpcLingMaxValue" BAddV="1000"/>
+			</Properties>
+		</Modifier>
+
+		<Modifier Name="Dan_Giant_Ling" Type="Normal">
+			<DisplayName>Cự Linh Đan</DisplayName>
+			<Desc>Khi tu luyện với Cự Linh Đan, linh khí sẽ cộng hưởng sâu sắc, giúp tăng tốc độ hồi phục linh khí và tốc độ tu luyện cơ bản.</Desc>
+			<MaxStack>1</MaxStack>
+			<Duration>9000</Duration>
+			<Display>1</Display>
+			<sync>1</sync>
+			<Properties>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="5"/>
+				<li Name="LingAbsorbSpeed" AddP="100"/>
+			</Properties>
+		</Modifier>
+
+		<Modifier Name="Dan_Greate_Ling" Type="Normal">
+			<DisplayName>Đại Linh Đan</DisplayName>
+			<Desc>Khi tu luyện với Đại Linh Đan, linh khí sẽ cộng hưởng sâu sắc, giúp tăng tốc độ hồi phục linh khí và tốc độ tu luyện cơ bản.</Desc>
+			<MaxStack>1</MaxStack>
+			<Duration>9000</Duration>
+			<Display>1</Display>
+			<sync>1</sync>
+			<Properties>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="3"/>
+				<li Name="LingAbsorbSpeed" AddP="100"/>
+			</Properties>
+		</Modifier>
+
+		<Modifier Name="Dan_FabaoNumAdd5" Type="Normal">
+			<DisplayName>Tăng 5 pháp bảo</DisplayName>
+			<Desc>Tăng tối đa 5 pháp bảo</Desc>
+			<MaxStack>0</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<BaseFive>1,1,1,1,1</BaseFive>
+			<Properties>
+				<li Name="NpcFight_FabaoNum" AddV="5"/>
+			</Properties>
+		</Modifier>
+
+		<Modifier Name="Dan_XinzhaiWan" Type="Normal">
+			<DisplayName>Tâm Trai Hoàn</DisplayName>
+			<Desc>Nhờ Tâm Trai Hoàn, tạm thời giảm ảnh hưởng của tâm trạng. Trong thời gian hiệu lực của Tâm Trai Hoàn, tâm cảnh sẽ không thay đổi.</Desc>
+			<Display>1</Display>
+			<Sync>1</Sync>
+			<MaxStack>100</MaxStack>
+			<Duration>6000</Duration>
+			<Properties>
+				<li Name="EmotionAmplificationFactor" BAddP="-1"/>
+			</Properties>
+			<SpecialFlags>
+				<li>FLAG_MINDHOLD</li>
+				<li>FLAG_LOCKMINDSTATE</li>
+			</SpecialFlags>
+		</Modifier>
+
+		<Modifier Name="Dan_CuiTiShenDan" Type="Normal">
+			<DisplayName>Thần Khu</DisplayName>
+			<Desc></Desc>
+			<MaxStack>0</MaxStack>
+			<Duration>-1</Duration>
+			<Properties>
+				<li Name="NpcFight_BaseDodgeChance" AddV="0.04"/>
+				<li Name="PainTolerance" AddV="1"/>
+				<li Name="BaseEmotionAddV" AddV="10"/>
+				<li Name="BodyPratice_BodyStrong" AddV="1"/>
+				<li Name="BodyPratice_BodyRecover" AddV="1"/>
+				<li Name="BodyPratice_MaxZhenQi" AddV="1"/>
+				<li Name="BodyPratice_RecoverZhenQi" AddV="5"/>
+				<li Name="BodyPratice_DefenseRecoverZhenQi" AddV="10"/>
+				<li Name="BodyPratice_QuenchingSpeed" AddV="0.05"/>
+				<li Name="BodyPractice_EatItemMaxRate" AddV="1"/>
+				<li Name="BodyPractice_EatItemProduceRateAddp" AddV="0.5"/>
+				<li Name="BodyPractice_EatItemProduceCountAddp" AddV="0.5"/>
+				<li Name="BodyPractice_Other_TunaAddp" AddV="0.2"/>
+				<li Name="BodyPractice_SuperPartAddp_AtkPower" AddV="5"/>
+				<li Name="BodyPractice_SuperPartAddp_DefPower" AddV="5"/>
+				<li Name="BodyPractice_SuperPartAddv_AtkRate" AddV="0.1"/>
+				<li Name="BodyPractice_SuperPartAddv_DefRate" AddV="0.1"/>
+				<li Name="BodyPractice_SuperPartAddv_CatchFabao" AddV="0.1"/>
+				<li Name="BodyPractice_SuperPartAddv_ArmorPenetration" AddV="1"/>
+				<li Name="BodyPratice_SuperPartRecoverAddP" AddV="1"/>
+				<li Name="BodyPractice_AngerFireEffectAddp" AddV="1"/>
+				<li Name="BodyPractice_AngerFireNum" AddV="1"/>
+				<li Name="BodyPractice_AngerFireDuration" AddV="0.2"/>
+				<li Name="BodyPractice_MaxFoodAddtion" AddV="2"/>
+			</Properties>
+		</Modifier>
+	</List>
+</ModifierDefs>

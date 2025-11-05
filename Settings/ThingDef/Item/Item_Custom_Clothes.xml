@@ -1,0 +1,58 @@
+<ThingDefs>
+	<List>
+		<ThingDef Type="Item" Name="Item_WRJ_SP_Clothes1" Parent="ClothesBase">
+			<ThingName>Áo Đạo Thuần Dương</ThingName>
+			<TexPath>res/Sprs/object/object_huafushangyi01</TexPath>
+			<MaxStack>1</MaxStack>
+			<Desc>Áo đạo ngưng tụ thuần dương chi lực, khi mặc có thể tăng cấp độ các kỹ năng và giảm sát thương ngũ hành một cách hiệu quả.</Desc>
+			<Rate>12</Rate>
+			<Beauty>15</Beauty>
+			<MaxHitPoints>300</MaxHitPoints>
+			<Flammability>
+				<Flammability>-1</Flammability>
+				<FlameSpawnThingDef></FlameSpawnThingDef>
+				<FlameSpawnChance>0</FlameSpawnChance>
+				<BurningPoint>1000</BurningPoint>
+			</Flammability>
+			<Item Lable="Clothes">
+				<NotRandom>1</NotRandom>
+				<BeMade>
+					<WorkToMake>400</WorkToMake>
+					<Quality>100</Quality>
+					<ArtDesc></ArtDesc>
+					<StuffCategories>
+						<Stuff name="SPStuffCategories"/>
+					</StuffCategories>
+					<CostStuffCount>1</CostStuffCount>
+				</BeMade>
+				<Equip>
+					<NeedSex>Male</NeedSex>
+					<ModelID>8</ModelID>
+					<TemperatureMaxAdd>250</TemperatureMaxAdd>
+					<TemperatureMinAdd>-100</TemperatureMinAdd>
+					<ToolModifier>Modifier_Item_WRJ_SP_Clothes1</ToolModifier>
+				</Equip>
+				<Rot>
+					<RotSpeed>0</RotSpeed>
+					<DaysToRotStart>0</DaysToRotStart>
+					<TempMin>0</TempMin>
+					<LingMax>0</LingMax>
+				</Rot>
+			</Item>
+		</ThingDef>
+		
+		<ThingDef Type="Item" Name="Item_WRJ_SP_Clothes2" Parent="Item_WRJ_SP_Clothes1">
+			<ThingName>Hỏa Hoán Vũ Y</ThingName>
+			<TexPath>res/Sprs/object/object_huafushangyi01</TexPath>
+			<MaxStack>1</MaxStack>
+			<Desc>Pháp y được may từ da của dị thú Hỏa Quang Thử, khi mặc có thể tăng cấp độ các kỹ năng và giảm sát thương ngũ hành một cách hiệu quả.</Desc>
+			<Item Lable="Clothes">
+				<Equip>
+					<NeedSex>Female</NeedSex>
+					<ModelID>7</ModelID>
+					<ToolModifier>Modifier_Item_WRJ_SP_Clothes2</ToolModifier>
+				</Equip>
+			</Item>
+		</ThingDef>
+	</List>
+</ThingDefs>

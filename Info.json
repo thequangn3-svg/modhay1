@@ -1,0 +1,26 @@
+{
+  "Name": "Tiancai",
+  "DisplayName": "MOD Bảo Điển Gian Lận",
+  "GameVersion": 1.19,
+  "Version": 2.0,
+  "Desc": "[Tác giả]\r\n Văn Khải\r\n[Giới thiệu]\r\nGiới thiệu MOD Bảo Điển Gian Lận\nThích hợp cho người chơi mới trải nghiệm game, cực kỳ thuận tiện cho việc phát triển giai đoạn đầu.\nBắt đầu với trải nghiệm mới, tặng kèm số lượng lớn vật tư ban đầu, công pháp, linh bảo.\n\n[color=#AE5F27][Nhân vật][/color]\nChiến binh 6 mặt 2 sao toàn diện: Vương Đại Tiên (nam), Tỏi Tép Thiếu Nữ (nữ), Lý Tiêu Dao (nam), Triệu Linh Nhi (nữ)\n\n[color=#AE5F27][Phù chú][/color]\nPhù Nội Môn, Phù Ngoại Môn. Đệ tử ngoại môn dùng một Phù Ngoại Môn là có thể 'cất cánh'. Đệ tử nội môn nên dùng 1 Phù Nội Môn + 1 Phù Ngoại Môn cùng lúc.\n\n[color=#AE5F27][Đan dược][/color]\nNội đan Chúc Long, Đại Thánh Đan, v.v., mặc định ẩn, nhận được thông qua việc học Dược Điển. Thêm vào Thần Đan Tôi Thể, phúc âm của thể tu.\n\n[color=#AE5F27][Khu vực][/color]\nĐất màu mỡ, nước sâu, nước nông, linh thổ, linh thủy, có thể tùy ý thay đổi.\n\n[color=#AE5F27][Kiến trúc][/color]\nTaobao Mall, kiến trúc thần bí đến từ dị giới, khiến người ta không kìm được mà muốn 'chặt tay' (mua sắm không kiểm soát).\n\n[color=#AE5F27][Thần thông][/color]\n[color=#FF0000]《Phi Long Thám Vân Thủ》[/color], có thể dùng lên NPC, 'thân thiện' lột sạch mọi trang bị của đối phương.\n[color=#FF0000]《Thánh Linh Tôi》[/color], chỉ có thể dùng lên pháp bảo, một lần nhấn đạt cấp 12 + 36 lần tẩy luyện thiên kiếp + tăng toàn diện thuộc tính.\n[color=#FF0000]《Đại Bảo Kiện》[/color], đúng như tên gọi, có thể dùng lên NPC, giúp họ thoát thai hoán cốt.\n[color=#FF0000]MOD độc lập Phi Long Thám Vân Thủ đã được tải lên[/color], dành cho những người bạn cần nó.\nCách nhận: Sự kiện 'Chặt Tay' ở cửa hàng Taobao - nhận được bí tịch.\n\n[color=#AE5F27][Sự kiện Taobao Mall][/color]\nMộng Hồi Du Tiên - Nhạc nền Tiên Kiếm 4\nTụ Hiền Đại Hội - nhân vật ngẫu nhiên với 5 chỉ số đều 10.\nMở khóa công pháp - Nếu đã mở khóa thì sẽ nhận được một bí tịch thượng cổ ngẫu nhiên.\n\n[color=#AE5F27][Vật phẩm Taobao Mall][/color]\nSương Chi Ai Thương - có thể hấp thụ Vĩnh Dạ để trở thành bí bảo.\nThánh Linh Châu - có thể hấp thụ bão sét để trở thành bí bảo.\nDạ Hiệu - có thể hấp thụ bão sét để trở thành bí bảo.\nHuyền Tửu - có thể hấp thụ bão bụi để trở thành bí bảo.\n",
+  "Author": "Xiao Ge",
+  "UIPackage": null,
+  "ID": "1820743225",
+  "Flag": 339915529,
+  "Tags": [
+    "Reincarnation",
+    "Esoterica",
+    "Elixir",
+    "Item",
+    "Equipment",
+    "Building",
+    "Function",
+    "Usability",
+    "ExcludeRealmsHeaven"
+  ],
+  "IncreasedDesc": "Theo yêu cầu của người chơi, đã tối ưu hóa logic của 《Đại Bảo Kiện》, giờ đây cũng có hiệu lực với nhân vật sau khi trọng sinh.",
+  "IsInsideCreat": false,
+  "Previews": [],
+  "ParentModInfo": null
+}

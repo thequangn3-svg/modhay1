@@ -1,0 +1,172 @@
+﻿<Esotericas>
+	<List>
+		<Esoterica Name="DanFang_TongYong">
+			<DisplayName>Yếu Lược Chân Đan</DisplayName>
+			<Desc>Một tác phẩm ghi lại các phương pháp luyện chế đan dược thường thấy trong giới tu hành.</Desc>
+			<Element>Jin</Element>
+			<Exp>123</Exp>
+			<EffectDesc>Các công dụng mạnh mẽ khác nhau</EffectDesc>
+			<Skills>
+				<li>TSkillSkill</li>
+			</Skills>
+			<Dans>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+			</Dans>
+			<Places>
+				<li>Place_KunLun1</li>
+			</Places>
+			<Secrets>
+				<li>4</li>
+			</Secrets>
+			<Flags></Flags>
+			<Modifier>Dissatisfaction</Modifier>	
+		</Esoterica>
+		<Esoterica Name="Custom_Esoterica_NiuBi">
+			<DisplayName>Bảo Điển Siêu Việt</DisplayName>
+			<StarLevel>1</StarLevel>
+			<Difficulty>6</Difficulty>
+			<Desc>Một bí pháp mà một vị đại năng thời thượng cổ đã lĩnh ngộ. Sau khi học, phàm nhân có thể chuyển hóa nhục thể thành Thiên Thần Chi Thể, toàn diện nâng cao thể chất.</Desc>
+			<GLevel>Qi</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>Nâng cao đáng kể các loại thuộc tính, giúp người mới trở thành rồng.</EffectDesc>
+			<Modifier>Other_Esoterica_Niubi</Modifier>	
+		</Esoterica>
+		<Esoterica Name="SpellEsoterica_Niubi">
+			<DisplayName>Ngọc Hàm Siêu Việt</DisplayName>
+			<Desc>Bí truyền của Đạo môn, ghi lại nhiều loại bùa chú rất hữu ích cho việc tu hành.</Desc>
+			<Hide>0</Hide>
+			<Element>None</Element>
+			<Type>None</Type>
+			<Exp>500</Exp>
+			<EffectDesc>Mở khóa bùa chú:\nNgoại Môn Phù\nNội Môn Phù\nThần Đạo Uy Phù\nThần Đạo Ẩn Phù</EffectDesc>
+			<Spells>
+				<li>Spell_Niubi1</li>
+				<li>Spell_Niubi2</li>
+				<li>Spell_Niubi3</li>
+				<li>Spell_Niubi4</li>
+			</Spells>
+		</Esoterica>
+		<Esoterica Name="DF_Esoterica_NiuBi">
+			<DisplayName>Dược Điển Siêu Việt</DisplayName>
+			<StarLevel>1</StarLevel>
+			<Difficulty>4</Difficulty>
+			<Desc>Dược điển của Đại Tiên Vương Đại Tiên thời thượng cổ, ghi lại một số đan phương quý giá nhất trong giới tu tiên.</Desc>
+			<Hide>0</Hide>
+			<Element>None</Element>
+			<Type>Dan</Type>
+			<Exp>500</Exp>
+			<EffectDesc>Học được đan phương:\nĐại Thánh Đan\nCự Linh Đan\nĐại Linh Đan\nChúc Long Nội Đan\nTạo Hóa Thần Đan\nÂm Dương Chân Linh Đan\nLong Hồn Chân Linh Đan\nPhượng Hồn Chân Linh Đan\nNiết Thiên Đan Siêu Việt</EffectDesc>
+			<Dans>
+				<li>Dan_IncreaseLife_Gai</li>
+				<li>Dan_GreateLing</li>
+				<li>Dan_GiantLing</li>
+				<li>Dan_ZhuLongNeiDan</li>
+				<li>Dan_ExtremeLofty</li>
+				<li>Dan_ZhuLongDan1</li>
+				<li>Dan_LongDan1</li>
+				<li>Dan_FengDan1</li>
+				<li>Dan_NiuBiLieTianDan</li>
+			</Dans>
+		</Esoterica>
+		<Esoterica Name="TC_Esoterica_NiuBi">
+			<DisplayName>Sách Ảnh Siêu Việt</DisplayName>
+			<Desc>Một cuốn sách ảnh bí ẩn đến từ dị giới, ghi lại nhiều phong tục và văn hóa từ một quốc gia vĩ đại.</Desc>
+			<Hide>0</Hide>
+			<Element>None</Element>
+			<Type>None</Type>
+			<Difficulty>0</Difficulty>
+			<EffectDesc>Mở khóa kiến trúc:\nĐèn lồng - Vạn Hóa An\nĐèn lồng - Tứ Hải Đồng\nMái nhà - Nghênh Xuân\nMái nhà - Nạp Phúc\nPháo hoa - Long Ca</EffectDesc>
+			<Buildings>
+				<li>Lantern5</li>
+				<li>Lantern6</li>
+				<li>WoodRoof_SpringFestival</li>
+				<li>StoneRoof_SpringFestival</li>
+				<li>Firecracker</li>
+			</Buildings>
+		</Esoterica>
+		<Esoterica Name="Magic_Esoterica_FLTYS">
+			<DisplayName>Phi Long Tham Vân Thủ</DisplayName>
+			<Icon>res/Sprs/ui/icon_zhoutian01</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>1</Difficulty>
+			<GLevel>Qi</GLevel>
+			<EffectDesc>[size=10][color=#D06508]Học được thần thông: Phi Long Tham Vân Thủ\nHiệp đạo Tứ Xuyên Lý Hàn Không khắp nơi cướp của người giàu giúp người nghèo, đã sáng tạo ra thần thông "Phi Long Tham Vân Thủ". Vương Đại Tiên du ngoạn thiên hạ tình cờ gặp được và học, sau đó truyền lại cho hậu nhân. Thần thông này có thể khiến mục tiêu cởi sạch quần áo một cách vô hình, là một kỹ năng cần có khi du lịch.\nNếu dùng lên thương nhân thì...[/color][/size]
+			</EffectDesc>
+			<Magics>
+				<li>Magic_WRJ_FLTYS</li>
+			</Magics>
+		</Esoterica>
+		<Esoterica Name="Magic_Esoterica_FBLC">
+			<DisplayName>Thánh Linh Thúy</DisplayName>
+			<Icon>res/Sprs/ui/icon_zhoutian01</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>1</Difficulty>
+			<GLevel>Qi</GLevel>
+			<EffectDesc>[size=10][color=#D06508]Học được thần thông: Thánh Linh Thúy\nCó thể toàn diện nâng cao uy lực, linh lực, tốc độ hồi linh, lực va chạm, chống va chạm, và khoảng cách tấn công của pháp bảo.[/color][/size]</EffectDesc>
+			<Magics>
+				<li>Magic_WRJ_FBLC</li>
+			</Magics>
+		</Esoterica>
+		<Esoterica Name="Magic_Esoterica_DBJ">
+			<DisplayName>Đại Bảo Kiện</DisplayName>
+			<Icon>res/Sprs/ui/icon_zhoutian01</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>1</Difficulty>
+			<GLevel>Qi</GLevel>
+			<EffectDesc>[size=10][color=#D06508]Học được thần thông: Đại Bảo Kiện\nCó thể toàn diện nâng cao tư chất tu tiên của một đệ tử.[/color][/size]</EffectDesc>
+			<Magics>
+				<li>Magic_WRJ_DBJ</li>
+			</Magics>
+		</Esoterica>
+		<Esoterica Name="Magic_Esoterica_FSItemCreate_M">
+			<DisplayName>Phong Thủy Ngưng Luyện</DisplayName>
+			<Icon>res/Sprs/ui/icon_zhoutian01</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>1</Difficulty>
+			<GLevel>Qi</GLevel>
+			<EffectDesc>[size=10][color=#D06508]Học được thần thông: Phong Thủy Ngưng Luyện\nTiêu hao tinh huyết bản nguyên để ban cho một vật phẩm thuộc tính trấn vật phong thủy.[/color][/size]</EffectDesc>
+			<Magics>
+				<li>Magic_FSItemCreate_M</li>
+			</Magics>
+		</Esoterica>
+		<Esoterica Name="Magic_Esoterica_BuildMine_M">
+			<DisplayName>Tạo Khoáng Thuật</DisplayName>
+			<Icon>res/Sprs/ui/icon_zhoutian01</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>1</Difficulty>
+			<GLevel>Qi</GLevel>
+			<EffectDesc>[size=10][color=#D06508]Học được thần thông: Tạo Khoáng Thuật\nTiêu hao một lượng lớn linh lực, nhổ khoáng sản chôn sâu dưới đất lên mặt đất.[/color][/size]</EffectDesc>
+			<Magics>
+				<li>Magic_BuildMine_M</li>
+			</Magics>
+		</Esoterica>
+		<Esoterica Name="Magic_Esoterica_GodResurrectionA_M">
+			<DisplayName>Tục Mệnh Chú</DisplayName>
+			<Icon>res/Sprs/ui/icon_zhoutian01</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>1</Difficulty>
+			<GLevel>Qi</GLevel>
+			<EffectDesc>[size=10][color=#D06508]Học được thần thông: Tục Mệnh Chú\nPhục sinh một nhân vật đang hấp hối hoặc đã chết.[/color][/size]</EffectDesc>
+			<Magics>
+				<li>Magic_GodResurrectionA_M</li>
+			</Magics>
+		</Esoterica>
+		<Esoterica Name="Magic_Esoterica_GodResurrectionB_M">
+			<DisplayName>Quần Thể Phản Sinh</DisplayName>
+			<Icon>res/Sprs/ui/icon_zhoutian01</Icon>
+			<StarLevel>2</StarLevel>
+			<Difficulty>1</Difficulty>
+			<GLevel>Qi</GLevel>
+			<EffectDesc>[size=10][color=#D06508]Học được thần thông: Quần Thể Phản Sinh\nPhục sinh tất cả nhân vật phe ta đang hấp hối hoặc đã chết trong màn chơi.[/color][/size]</EffectDesc>
+			<Magics>
+				<li>Magic_GodResurrectionB_M</li>
+			</Magics>
+		</Esoterica>
+	</List>
+</Esotericas>

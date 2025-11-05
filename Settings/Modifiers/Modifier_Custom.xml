@@ -1,0 +1,298 @@
+<ModifierDefs>
+	<List>
+		<Modifier Name="Other_Esoterica_Niubi" Type="Normal">
+			<DisplayName>Bảo Điển Siêu Việt</DisplayName>
+			<Desc>Bạn đã học được Bảo Điển Siêu Việt, bạn thật sự rất siêu việt.</Desc>
+			<MaxStack>0</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<BaseFive>1,1,1,1,1</BaseFive>
+			<Properties>
+				<li Name="NpcLingMaxValue" AddP="1"/>
+				<li Name="MaxAge" AddV="400"/>
+				<li Name="MindStateBaseValue" AddV="100"/>
+				<li Name="BaseEmotionAddV" AddV="200"/>
+				<li Name="PracticeFoodConsumeConstant" AddV="-10"/>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="1"/>
+				<li Name="ComfyTMin" AddV="-100"/>
+				<li Name="ToleranceTMin" AddV="-100"/>
+				<li Name="ComfyTMax" AddV="200"/>
+				<li Name="ToleranceTMax" AddV="200"/>
+				<li Name="NpcFight_BaseHitChance" AddV="9.4"/>
+				<li Name="NpcFight_BaseDodgeChance" AddV="9.2"/>
+				<li Name="PainTolerance" AddP="9.5"/>
+				<li Name="NutritionToJingYuanK" AddV="0.05"/>
+				<li Name="NpcFight_FabaoPowerAddP" BAddP="0.5"/>
+				<li Name="NpcFight_FabaoLingRecoverAddP" BAddP="0.5"/>
+				<li Name="NpcFight_FabaoMaxLingAddP" BAddP="0.5"/>
+				<li Name="NpcFight_FabaoFlySpeedAddP" BAddP="0.5"/>
+				<li Name="NpcFight_FabaoTurnSpeedAddP" BAddP="0.5"/>
+				<li Name="NpcFight_FabaoTrailingLengthAddP" BAddP="0.5"/>
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="1"/>
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="1"/>
+				<li Name="NutritionConsumeConstant" AddP="-1"/>
+				<li Name="WaterConsumeConstant" AddP="-1"/>
+				<li Name="SpeedOfMindStateCoefficient" AddP="-1"/>
+				<li Name="NpcFight_SpellPowerAddP" BAddP="0.5"/>
+				<li Name="NpcFight_ShieldConversionRate" BAddP="0.5"/>
+				<li Name="FabaoMake_SuccessRateAddV" AddV="10"/>
+				<li Name="FabaoMake_SpeedAddV" AddV="10"/>
+				<li Name="FabaoMake_LingInheritRateAddV" AddV="100"/>
+				<li Name="FabaoMake_QualityAddV" AddV="10"/>
+				<li Name="FabaoMake_TwelveRateChance" AddV="10"/>
+				<li Name="DanMake_SuccessRateAddV" AddV="10"/>
+				<li Name="DanMake_SpeedAddV" AddV="1"/>
+				<li Name="DanMake_YieldAddP" AddV="10"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_JZ_xuanjiu" Type="Normal">
+			<DisplayName>Huyền Tửu</DisplayName>
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<Skills>
+				<li Name="FightSkill" LevelOver="5"/>
+				<li Name="Fabao" LevelOver="5"/>
+				<li Name="Manual" LevelOver="5"/>
+				<li Name="Medicine" LevelOver="5"/>
+				<li Name="Barrier" LevelOver="5"/>
+				<li Name="Zhen" LevelOver="5"/>
+			</Skills>
+			<Properties>
+				<li Name="NpcFight_ShieldConversionRate" AddV="5"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.1"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_XL_yejiao" Type="Normal">
+			<DisplayName>Dạ Giao</DisplayName>
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<Skills>
+				<li Name="FightSkill" LevelOver="5"/>
+				<li Name="Fabao" LevelOver="5"/>
+				<li Name="Manual" LevelOver="5"/>
+				<li Name="Medicine" LevelOver="5"/>
+				<li Name="Barrier" LevelOver="5"/>
+				<li Name="Zhen" LevelOver="5"/>
+			</Skills>
+			<Properties>
+				<li Name="NpcFight_ShieldConversionRate" AddV="5"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.1"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_SP_liujingyanghui" Type="Normal">
+			<DisplayName>Lưu Cảnh Dương Huy</DisplayName>
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<Skills>
+				<li Name="FightSkill" LevelOver="5"/>
+				<li Name="Fabao" LevelOver="5"/>
+				<li Name="Manual" LevelOver="5"/>
+				<li Name="Medicine" LevelOver="5"/>
+				<li Name="Barrier" LevelOver="5"/>
+				<li Name="Zhen" LevelOver="5"/>
+			</Skills>
+			<Properties>
+				<li Name="NpcFight_ShieldConversionRate" AddV="5"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.1"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_SP_furonghonge" Type="Normal">
+			<DisplayName>Phù Dung Hồng Ngạc</DisplayName>
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<Skills>
+				<li Name="FightSkill" LevelOver="5"/>
+				<li Name="Fabao" LevelOver="5"/>
+				<li Name="Manual" LevelOver="5"/>
+				<li Name="Medicine" LevelOver="5"/>
+				<li Name="Barrier" LevelOver="5"/>
+				<li Name="Zhen" LevelOver="5"/>
+			</Skills>
+			<Properties>
+				<li Name="NpcFight_ShieldConversionRate" AddV="5"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.1"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.1"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_ShengLingZhu" Type="Normal">
+			<DisplayName>Thánh Linh Châu</DisplayName>
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<Skills>
+				<li Name="FightSkill" LevelOver="10"/>
+				<li Name="Fabao" LevelOver="10"/>
+				<li Name="Manual" LevelOver="10"/>
+				<li Name="Medicine" LevelOver="10"/>
+				<li Name="Barrier" LevelOver="10"/>
+				<li Name="Zhen" LevelOver="10"/>
+			</Skills>
+			<Properties>
+				<li Name="NpcFight_ShieldConversionRate" AddV="10"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.2"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.2"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.2"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.2"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.2"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Gong11_LvUpEsoterica_12" Type="Normal">
+			<DisplayName>Gong11_LvUpEsoterica_12</DisplayName>
+			<MaxStack>0</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Properties>
+				<li Name="NpcFight_FabaoPowerAddP" AddP="25"/>
+				<li Name="NpcFight_FabaoPowerAddP" BAddP="0.5"/>
+				<li Name="NpcFight_FabaoMaxLingAddP" AddP="-9999"/>
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddP="-9999"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Gong3_LvUpEsoterica_3" Type="Normal">
+			<DisplayName>Gong3_LvUpEsoterica_3</DisplayName>
+			<MaxStack>0</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Properties>
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="0.5"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_WRJ_SP_Clothes1" Type="Normal">
+			<DisplayName>Pháp Y 1</DisplayName>	
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<Skills>
+				<li Name="FightSkill" LevelOver="5"/>
+				<li Name="Fabao" LevelOver="5"/>
+				<li Name="Manual" LevelOver="5"/>
+				<li Name="Medicine" LevelOver="5"/>
+				<li Name="Barrier" LevelOver="5"/>
+				<li Name="Zhen" LevelOver="5"/>
+			</Skills>
+			<Properties>
+				<li Name="MindStateBaseValue" AddV="15"/>
+				<li Name="NpcFight_ShieldConversionRate" AddV="0.25"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.05"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_WRJ_SP_Clothes2" Type="Normal">
+			<DisplayName>Pháp Y 2</DisplayName>	
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<Skills>
+				<li Name="FightSkill" LevelOver="5"/>
+				<li Name="Fabao" LevelOver="5"/>
+				<li Name="Manual" LevelOver="5"/>
+				<li Name="Medicine" LevelOver="5"/>
+				<li Name="Barrier" LevelOver="5"/>
+				<li Name="Zhen" LevelOver="5"/>
+			</Skills>
+			<Properties>
+				<li Name="MindStateBaseValue" AddV="15"/>
+				<li Name="NpcFight_ShieldConversionRate" AddV="0.25"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.05"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_WRJ_SP_Trousers1" Type="Normal">
+			<DisplayName>Pháp Quần 1</DisplayName>	
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<SpecialFlags>
+				<li>FLAG_ADDTIONFLY</li>
+			</SpecialFlags>
+			<Skills>
+				<li Name="FightSkill" LevelOver="5"/>
+				<li Name="Fabao" LevelOver="5"/>
+				<li Name="Manual" LevelOver="5"/>
+				<li Name="Medicine" LevelOver="5"/>
+				<li Name="Barrier" LevelOver="5"/>
+				<li Name="Zhen" LevelOver="5"/>
+			</Skills>
+			<Properties>
+				<li Name="MindStateBaseValue" AddV="15"/>
+				<li Name="NpcFight_ShieldConversionRate" AddV="0.25"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.05"/>
+			</Properties>
+		</Modifier>
+		
+		<Modifier Name="Modifier_Item_WRJ_SP_Trousers2" Type="Normal">
+			<DisplayName>Pháp Quần 2</DisplayName>	
+			<MaxStack>1</MaxStack>
+			<Duration>-1</Duration>
+			<Display>0</Display>
+			<Sync>1</Sync>
+			<SpecialFlags>
+				<li>FLAG_ADDTIONFLY</li>
+			</SpecialFlags>
+			<Skills>
+				<li Name="FightSkill" LevelOver="5"/>
+				<li Name="Fabao" LevelOver="5"/>
+				<li Name="Manual" LevelOver="5"/>
+				<li Name="Medicine" LevelOver="5"/>
+				<li Name="Barrier" LevelOver="5"/>
+				<li Name="Zhen" LevelOver="5"/>
+			</Skills>
+			<Properties>
+				<li Name="MindStateBaseValue" AddV="15"/>
+				<li Name="NpcFight_ShieldConversionRate" AddV="0.25"/>
+				<li Name="NpcFight_ShieldResistanceToJin" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToMu" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToShui" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.05"/>
+				<li Name="NpcFight_ShieldResistanceToTu" AddV="0.05"/>
+			</Properties>
+		</Modifier>
+	</List>
+</ModifierDefs>

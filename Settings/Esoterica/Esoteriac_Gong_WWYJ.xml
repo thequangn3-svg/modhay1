@@ -1,0 +1,162 @@
+<Esotericas>
+	<List>
+		<Esoterica Name="DanFang_TongYong">
+			<DisplayName>Yếu Lược Chân Đan</DisplayName>
+			<Desc>Một tác phẩm ghi lại các phương pháp luyện chế đan dược thường thấy trong giới tu hành.</Desc>
+			<Element>Jin</Element>
+			<Exp>123</Exp>
+			<EffectDesc>Các công dụng mạnh mẽ khác nhau</EffectDesc>
+			<Skills>
+				<li>TSkillSkill</li>
+			</Skills>
+			<Dans>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+				<li>Dan_IncreaseLife4</li>
+			</Dans>
+			<Places>
+				<li>Place_KunLun1</li>
+			</Places>
+			<Secrets>
+				<li>4</li>
+			</Secrets>
+			<Flags></Flags>
+			<Modifier>Dissatisfaction</Modifier>	
+		</Esoterica>
+		
+		<Esoterica Name="GongWWYJ_Esoterica_NiuBi">
+			<DisplayName>Hóa Hình Siêu Việt</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Bí pháp luyện thần của Thanh Sơn Kiếm Điển, đã thất truyền từ lâu. Tu luyện thuật này có thể khiến nguyên thần phân hóa, tạo ra chín phân thần.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<GodSoulCount>9</GodSoulCount>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_NiuBi">
+			<DisplayName>Hóa Hình Siêu Việt</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Bí pháp luyện thần của Thanh Sơn Kiếm Điển, đã thất truyền từ lâu. Tu luyện thuật này có thể khiến nguyên thần phân hóa, tạo ra chín phân thần.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>Dissatisfaction</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_1">
+			<DisplayName>Thừa Thiên Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Thừa Thiên Kiếm Quyết trong Thanh Sơn Kiếm Điển, đã thất truyền từ lâu. Tu luyện thuật này có thể khiến nguyên thần phân hóa, tạo ra chín phân thần.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_1</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_1">
+			<DisplayName>Thừa Thiên Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Thừa Thiên Kiếm Quyết trong Thanh Sơn Kiếm Điển, đã thất truyền từ lâu. Tu luyện thuật này có thể khiến nguyên thần phân hóa, tạo ra chín phân thần.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_1</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_1">
+			<DisplayName>Thừa Thiên Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Thừa Thiên Kiếm Quyết trong Thanh Sơn Kiếm Điển, đã thất truyền từ lâu. Tu luyện thuật này có thể khiến nguyên thần phân hóa, tạo ra chín phân thần.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_1</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_1">
+			<DisplayName>Thừa Thiên Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Thừa Thiên Kiếm Quyết trong Thanh Sơn Kiếm Điển, đã thất truyền từ lâu. Tu luyện thuật này có thể khiến nguyên thần phân hóa, tạo ra chín phân thần.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_1</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_1">
+			<DisplayName>Thừa Thiên Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Thừa Thiên Kiếm Quyết trong Thanh Sơn Kiếm Điển, đã thất truyền từ lâu. Tu luyện thuật này có thể khiến nguyên thần phân hóa, tạo ra chín phân thần.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_1</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_1">
+			<DisplayName>Thừa Thiên Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Thừa Thiên Kiếm Quyết trong Thanh Sơn Kiếm Điển, đã thất truyền từ lâu. Tu luyện thuật này có thể khiến nguyên thần phân hóa, tạo ra chín phân thần.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_1</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_7">
+			<DisplayName>Thất Mai Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Thất Mai Kiếm Quyết trong Thanh Sơn Kiếm Điển, tuyệt học của Cửu Phong Thanh Sơn Tông, đã thất truyền từ lâu. Hiệu quả tốt nhất khi kết hợp với bí bảo Như Tuế Kiếm của Vương Đại Tiên.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_7</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_8">
+			<DisplayName>Bát Phương Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Bát Phương Kiếm Quyết trong Thanh Sơn Kiếm Điển, tuyệt học của Cửu Phong Thanh Sơn Tông, đã thất truyền từ lâu. Hiệu quả tốt nhất khi kết hợp với bí bảo Triều Lai Kiếm của Vương Đại Tiên.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_8</Modifier>
+		</Esoterica>
+
+		<Esoterica Name="GongWWYJ_Esoterica_9">
+			<DisplayName>Cửu Tử Kiếm Quyết</DisplayName>
+			<StarLevel>2</StarLevel>
+			<Difficulty>15</Difficulty>
+			<Desc>Cửu Tử Kiếm Quyết trong Thanh Sơn Kiếm Điển, tuyệt học của Cửu Phong Thanh Sơn Tông, đã thất truyền từ lâu. Hiệu quả tốt nhất khi kết hợp với bí bảo Phất Tư Kiếm của Vương Đại Tiên.</Desc>
+			<GLevel>God</GLevel>
+			<Element>None</Element>
+			<Type>None</Type>
+			<EffectDesc>[size=10][color=#D06508]Tăng thêm chín nguyên thần phân thần, rất lợi hại![/color][/size]</EffectDesc>
+			<Modifier>GongWWYJ_Esoterica_9</Modifier>
+		</Esoterica>
+	</List>
+</Esotericas>

@@ -1,0 +1,1042 @@
+﻿<ThingDefs>
+	<List>
+		<ThingDef Type="Item" Name="Item_Other_Hulu997">
+			<ThingName>Tiên Thiên Hỗn Nguyên Hồ Lô</ThingName>
+			<TexPath>Spr\Object\object_motian1000 (48).png</TexPath>
+			<Desc>Đất trời mới khai, hỗn độn sinh ra, linh vật hoang dã, hỗn nguyên ngũ hành.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Chaos</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Tiên Hồ, Kiếm Hồ, Hồ Lô</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Hulu998">
+			<ThingName>Tiên Thiên Minh Thủy Hồ Lô</ThingName>
+			<TexPath>Spr\Object\object_qita1000 (67).png</TexPath>
+			<Desc>Đất trời mới khai, hỗn độn sinh ra, linh vật hoang dã, ngũ hành thuộc Thủy.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Shui</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Tiên Hồ, Kiếm Hồ, Hồ Lô</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Hulu999">
+			<ThingName>Tiên Thiên Ly Hỏa Hồ Lô</ThingName>
+			<TexPath>Spr\Object\object_qita1000 (74).png</TexPath>
+			<Desc>Đất trời mới khai, hỗn độn sinh ra, linh vật hoang dã, ngũ hành thuộc Hỏa.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Huo</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Tiên Hồ, Kiếm Hồ, Hồ Lô</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+					<li>GreatThing_Fly</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Yuanbao999">
+			<ThingName>Kim Tinh Nguyên Bảo</ThingName>
+			<TexPath>Spr\Object\object_qita1000 (95).png</TexPath>
+			<Desc>Huyền Thiên Chi Bảo</Desc>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Jin</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Nguyên Bảo, Trấn</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_FunPainting999" Parent="MaterialBase">
+			<ThingName>Lục Dục Đồ</ThingName>
+			<TexPath>Spr\Object\object_qqsh1000 (41).png</TexPath>
+			<Desc>Tướng tùy tâm sinh, ma do niệm tới, thay đổi ngẫu nhiên, khó đoán.</Desc>
+			<MaxStack>1</MaxStack>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Huo</ElementKind>
+			<Item Lable="Other">
+				<FabaoSuffix>Quyển, Đồ, Lục</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+			</Item>
+			<Ling>
+				<AddionLing>0</AddionLing>
+				<AddionRadius>1</AddionRadius>
+				<AddionFailing>0</AddionFailing>
+				<AddionFailRadius>0</AddionFailRadius>
+				<Attenuation>0.05</Attenuation>
+				<Absorption>0.6</Absorption>
+				<Accommodate>40</Accommodate>
+			</Ling>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_FunPoem999" Parent="MaterialBase">
+			<ThingName>Vị Ương Nghiên</ThingName>
+			<TexPath>Spr\Object\object_qqsh1000 (34).png</TexPath>
+			<Desc>Huyền Thiên Chi Bảo</Desc>
+			<MaxStack>1</MaxStack>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Tu</ElementKind>
+			<Flammability>
+				<Flammability>0.6</Flammability>
+				<FlameSpawnThingDef></FlameSpawnThingDef>
+				<FlameSpawnChance>0</FlameSpawnChance>
+				<BurningPoint>120</BurningPoint>
+			</Flammability>
+			<Item Lable="Other">
+				<FabaoSuffix>Nghiên, Trấn</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+			</Item>
+			<Ling>
+				<AddionLing>0</AddionLing>
+				<AddionRadius>1</AddionRadius>
+				<AddionFailing>0</AddionFailing>
+				<AddionFailRadius>0</AddionFailRadius>
+				<Attenuation>0.05</Attenuation>
+				<Absorption>0.6</Absorption>
+				<Accommodate>40</Accommodate>
+			</Ling>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_FunMusic999" Parent="MaterialBase">
+			<ThingName>Mặc Ngọc Tỳ Bà</ThingName>
+			<TexPath>Spr\Object\object_qqsh1000 (48).png</TexPath>
+			<Desc>Huyền Thiên Chi Bảo</Desc>
+			<MaxStack>1</MaxStack>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Shui</ElementKind>
+			<Flammability>
+				<Flammability>0.6</Flammability>
+				<FlameSpawnThingDef></FlameSpawnThingDef>
+				<FlameSpawnChance>0</FlameSpawnChance>
+				<BurningPoint>120</BurningPoint>
+			</Flammability>
+			<Item Lable="Other">
+				<FabaoSuffix>Tỳ Bà</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+			</Item>
+			<Ling>
+				<AddionLing>0</AddionLing>
+				<AddionRadius>1</AddionRadius>
+				<AddionFailing>0</AddionFailing>
+				<AddionFailRadius>0</AddionFailRadius>
+				<Attenuation>0.05</Attenuation>
+				<Absorption>0.6</Absorption>
+				<Accommodate>40</Accommodate>
+			</Ling>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_FunChess999" Parent="MaterialBase">
+			<ThingName>Trân Lung Kỳ</ThingName>
+			<TexPath>Spr\Object\object_qqsh1000 (31).png</TexPath>
+			<Desc>Huyền Thiên Chi Bảo</Desc>
+			<MaxStack>1</MaxStack>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Mu</ElementKind>
+			<Flammability>
+				<Flammability>0.6</Flammability>
+				<FlameSpawnThingDef></FlameSpawnThingDef>
+				<FlameSpawnChance>0</FlameSpawnChance>
+				<BurningPoint>120</BurningPoint>
+			</Flammability>
+			<Item Lable="Other">
+				<FabaoSuffix>Kỳ</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+			</Item>
+			<Ling>
+				<AddionLing>0</AddionLing>
+				<AddionRadius>1</AddionRadius>
+				<AddionFailing>0</AddionFailing>
+				<AddionFailRadius>0</AddionFailRadius>
+				<Attenuation>0.05</Attenuation>
+				<Absorption>0.6</Absorption>
+				<Accommodate>40</Accommodate>
+			</Ling>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Zhen999">
+			<ThingName>Canh Tân Châm (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_wuqi1000 (3).png</TexPath>
+			<Desc>Kết thành từ Kim Tinh Canh Tân Tiên Thiên, gồm 5 chi, vô cùng sắc bén.</Desc>
+			<MaxStack>1</MaxStack>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Jin</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Châm, Thích</FabaoSuffix>
+				<PhysicalLables>
+					<li>Sharp</li>
+					<li>Smooth2</li>
+					<li>SmallThing</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Lingluo999">
+			<ThingName>Huyền Thiên Lăng (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_shipin1000 (3).png</TexPath>
+			<Desc>Tiên Thiên Chí Bảo</Desc>
+			<MaxStack>1</MaxStack>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Mu</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Lăng</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>Light1</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Lingdang999">
+			<ThingName>Huyễn Tâm Linh (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_shipin1000 (7).png</TexPath>
+			<Desc>Tiên Thiên Chí Bảo</Desc>
+			<MaxStack>1</MaxStack>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Shui</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Shanzi999">
+			<ThingName>Ly Hỏa Phiến (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_shanzi1000 (2).png</TexPath>
+			<Desc>Tiên Thiên Chí Bảo</Desc>
+			<MaxStack>1</MaxStack>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Huo</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Phiến</FabaoSuffix>
+				<PhysicalLables>
+					<li>Sharp</li>
+					<li>Light1</li>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Umbrella999">
+			<ThingName>Mậu Kỷ Tán (Vật liệu)</ThingName>
+			<MaxStack>1</MaxStack>
+			<TexPath>Spr\Object\object_shan1000 (2).png</TexPath>
+			<Desc>Hóa thành từ Thổ Tinh Mậu Kỷ Tiên Thiên, hình dạng như cái ô, phát ra ánh sáng mờ ảo.</Desc>
+			<Beauty>10</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Tu</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Tán, Bảo Cái, Kim Tràng</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Knock</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Zhong999">
+			<ThingName>Thái Hư Chung (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_qita1000 (76).png</TexPath>
+			<Desc>Hồng Hoang Kỳ Vật, ngũ hành thuộc Kim.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Jin</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Chung</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Knock</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Jian999">
+			<ThingName>Trấn Ngục Kiếm (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_wuqi1000 (19).png</TexPath>
+			<Desc>Hồng Hoang Kỳ Vật, ngũ hành thuộc Thủy.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Shui</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Kiếm</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Yin999">
+			<ThingName>Khôn Trạch Ấn (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_tdyj1000 (27).png</TexPath>
+			<Desc>Hồng Hoang Kỳ Vật, ngũ hành thuộc Thổ.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Tu</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Ấn, Trấn</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+					<li>GreatThing_Fly</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Ta999">
+			<ThingName>Hồng Mông Tháp (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_tdyj1000 (29).png</TexPath>
+			<Desc>Hồng Hoang Kỳ Vật.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>None</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Tháp</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Jin999">
+			<ThingName>Diễm Kính (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_tdyj1000 (30).png</TexPath>
+			<Desc>Hồng Hoang Kỳ Vật, ngũ hành thuộc Hỏa.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Huo</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Kính</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Ding999">
+			<ThingName>Càn Nguyên Đỉnh (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_tdyj1000 (21).png</TexPath>
+			<Desc>Hồng Hoang Kỳ Vật, ngũ hành thuộc Thổ.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Tu</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Đỉnh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+					<li>GreatThing_Fly</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Ruyi999">
+			<ThingName>Tiên Thiên Hỗn Nguyên Như Ý (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_qita1000.png</TexPath>
+			<Desc>Hồng Hoang Kỳ Vật, ngũ hành hỗn nguyên.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Chaos</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Như Ý</FabaoSuffix>
+				<PhysicalLables>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Jian998">
+			<ThingName>Cửu Nguyệt Tử Mẫu Kiếm (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\object_motian1000 (68).png</TexPath>
+			<Desc>Thượng Cổ Chí Bảo</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>None</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Kiếm</FabaoSuffix>
+				<PhysicalLables>
+					<li>Sharp</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Futou999">
+			<ThingName>Diệt Hồn Phủ (Vật liệu)</ThingName>
+			<MaxStack>5</MaxStack>
+			<TexPath>Spr\Object\object_wuqi1000 (50).png</TexPath>
+			<Desc>Môn phái tu tiên thượng cổ Âm La Giáo luyện chế từ Huyền Thiết, là pháp khí chuyên dụng cho đệ tử nội môn, hiện là vật liệu tuyệt vời để luyện bảo trong giới tu tiên.</Desc>
+			<Beauty>7</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Jin</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Phủ, Việt</FabaoSuffix>
+				<PhysicalLables>
+					<li>Sharp</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Jian997">
+			<ThingName>Phệ Hồn Kiếm (Vật liệu)</ThingName>
+			<MaxStack>5</MaxStack>
+			<TexPath>Spr\Object\object_wuqi1000 (38).png</TexPath>
+			<Desc>Môn phái tu tiên thượng cổ Âm La Giáo luyện chế từ Huyền Thiết, là pháp khí chuyên dụng cho đệ tử nội môn, hiện là vật liệu tuyệt vời để luyện bảo trong giới tu tiên.</Desc>
+			<Beauty>7</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Mu</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Kiếm</FabaoSuffix>
+				<PhysicalLables>
+					<li>Sharp</li>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Gong999">
+			<ThingName>Truy Hồn Cung (Vật liệu)</ThingName>
+			<MaxStack>5</MaxStack>
+			<TexPath>Spr\Object\object_wuqi1000 (1).png</TexPath>
+			<Desc>Môn phái tu tiên thượng cổ Âm La Giáo luyện chế từ Huyền Thiết, là pháp khí chuyên dụng cho đệ tử nội môn, hiện là vật liệu tuyệt vời để luyện bảo trong giới tu tiên.</Desc>
+			<Beauty>7</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Shui</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Cung</FabaoSuffix>
+				<PhysicalLables>
+					<li>Sharp</li>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Dao999">
+			<ThingName>Lục Hồn Đao (Vật liệu)</ThingName>
+			<MaxStack>5</MaxStack>
+			<TexPath>Spr\Object\object_wuqi1000 (24).png</TexPath>
+			<Desc>Môn phái tu tiên thượng cổ Âm La Giáo luyện chế từ Huyền Thiết, là pháp khí chuyên dụng cho đệ tử nội môn, hiện là vật liệu tuyệt vời để luyện bảo trong giới tu tiên.</Desc>
+			<Beauty>7</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Tu</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Đao</FabaoSuffix>
+				<PhysicalLables>
+					<li>Sharp</li>
+					<li>Smooth2</li>
+					<li>GreatThing_Knock</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Fan999">
+			<ThingName>Âm La Phiến (Vật liệu)</ThingName>
+			<MaxStack>5</MaxStack>
+			<TexPath>Spr\Object\object_motian1000 (54).png</TexPath>
+			<Desc>Môn phái tu tiên thượng cổ Âm La Giáo luyện chế từ Huyền Thiết, là pháp khí chuyên dụng cho đệ tử nội môn, hiện là vật liệu tuyệt vời để luyện bảo trong giới tu tiên.</Desc>
+			<Beauty>7</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Huo</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Phiến</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Fly</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Zhu999">
+			<ThingName>La Sát Châu (Vật liệu)</ThingName>
+			<MaxStack>5</MaxStack>
+			<TexPath>Spr\Object\object_qita1000 (113).png</TexPath>
+			<Desc>Môn phái tu tiên thượng cổ Âm La Giáo luyện chế từ Huyền Thiết, là pháp khí chuyên dụng cho đệ tử nội môn, hiện là vật liệu tuyệt vời để luyện bảo trong giới tu tiên.</Desc>
+			<Beauty>7</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>None</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Châu</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Qinglong01">
+			<ThingName>Thanh Long Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (59).png</TexPath>
+			<Desc>Thanh Long phương Đông, Giáp Ất Mộc, trong suốt không bẩn, khuấy động không đục, gần không lấy được, xa không bỏ được, tiềm ẩn biến hóa vô tận.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Mu</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>Mu</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Zhuque01">
+			<ThingName>Chu Tước Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (3).png</TexPath>
+			<Desc>Chu Tước phương Nam, là gốc của niềm vui, chia thân ra làm 5, 3 phần trên, 2 phần dưới, ý nghĩa của 3 ngày 2 đêm.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Huo</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>Huo</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Baihu01">
+			<ThingName>Bạch Hổ Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (23).png</TexPath>
+			<Desc>Bạch Hổ phương Tây, tố chất anh tuấn, thân trắng như tuyết, uy hiếp cầm thú, gầm vang sơn lâm.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Jin</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>Jin</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Xuanwu01">
+			<ThingName>Huyền Vũ Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (70).png</TexPath>
+			<Desc>Huyền Vũ phương Bắc, tức là rùa rắn. Vị trí ở phương Bắc, nên gọi là Huyền. Thân có vảy giáp, nên gọi là Vũ.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Shui</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>Shui</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Juyuan01">
+			<ThingName>Sơn Nhạc Cự Viên Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (46).png</TexPath>
+			<Desc>Bảng Kỳ Trùng Dị Thú, vị trí 46, di dời núi non, lực lớn vô cùng.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Tu</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+					<li>GreatThing_Fly</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>Tu</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Juweihu01">
+			<ThingName>Cửu Vĩ Hồ Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (72).png</TexPath>
+			<Desc>Bảng Kỳ Trùng Dị Thú, vị trí 9.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>None</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>None</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Tianzhu01">
+			<ThingName>Thiên Tinh Chu Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (33).png</TexPath>
+			<Desc>Bảng Kỳ Trùng Dị Thú, vị trí 33, cơ thể cấu tạo từ Tinh Thạch Huyền Thiên, vô cùng cứng rắn, thân chứa kịch độc.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>None</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>None</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Xiezi01">
+			<ThingName>Thị Huyết Bò Cạp Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (28).png</TexPath>
+			<Desc>Bảng Kỳ Trùng Dị Thú, vị trí 28, vô cùng khát máu, đuôi sắc bén, chạm vào là chết không còn đường sống.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Huo</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>Huo</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Hudie01">
+			<ThingName>Huyễn Tâm Điệp Nguyên Thần</ThingName>
+			<TexPath>Spr\Object\object_yishou1000 (48).png</TexPath>
+			<Desc>Bảng Kỳ Trùng Dị Thú, vị trí 48, cánh bướm vỗ nhẹ, lúc ẩn lúc hiện, người nhìn thấy sẽ như chìm vào mộng ảo.</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Shui</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Linh</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Ling</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+			<Ling>
+				<LingSource>30000</LingSource>
+			</Ling>
+			<Element>
+				<Kind>Shui</Kind>
+				<Value>12</Value>
+				<Radius>9</Radius>
+				<Failing>0.1</Failing>
+				<FailRadius>1</FailRadius>
+			</Element>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Fenshen01">
+			<ThingName>Hỗn Nguyên Phân Thân</ThingName>
+			<TexPath>Spr\Object\object_kuilei1000.png</TexPath>
+			<Desc>Phân thân</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Chaos</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Phân Thân</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Fenshen02">
+			<ThingName>Thất Tình Phân Thân</ThingName>
+			<TexPath>Spr\Object\object_kuilei1000 (44).png</TexPath>
+			<Desc>Phân thân</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Shui</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Phân Thân</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Rot</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_Other_Fenshen03">
+			<ThingName>Lục Dục Phân Thân</ThingName>
+			<TexPath>Spr\Object\object_kuilei1000 (67).png</TexPath>
+			<Desc>Phân thân</Desc>
+			<Beauty>75</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>Huo</ElementKind>
+			<Item>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Phân Thân</FabaoSuffix>
+				<PhysicalLables>
+					<li>Smooth2</li>
+					<li>GreatThing_Fly</li>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Knock</li>
+				</PhysicalLables>
+				<BeMaterial>
+					<NamePrefix></NamePrefix>
+					<RateWhenBeMain>8</RateWhenBeMain>
+				</BeMaterial>
+			</Item>
+		</ThingDef>
+		<ThingDef Type="Item" Name="Item_SPStuffCategories">
+			<ThingName>Linh Đan (Vật liệu)</ThingName>
+			<TexPath>Spr\Object\lingdan.png</TexPath>
+			<MaxStack>5000</MaxStack>
+			<Rate>9</Rate>
+			<ElementKind>None</ElementKind>
+			<Item Lable="SPStuffCategories">
+				<NotRandom>1</NotRandom>
+				<BeMaterial>
+					<RateWhenBeMain>12</RateWhenBeMain>
+					<ClothesColorID>9</ClothesColorID>
+					<CostMultiplier>1</CostMultiplier>
+					<NamePrefix></NamePrefix>
+					<ColorWhenBeMain>FFFFFFFF</ColorWhenBeMain>
+					<AttackSpeedWhenBeMain>0</AttackSpeedWhenBeMain>
+					<LingShieldWhenBeMain>1</LingShieldWhenBeMain>
+					<TemperatureMaxAddWhenBeMain>0</TemperatureMaxAddWhenBeMain>
+					<TemperatureMinAddWhenBeMain>0</TemperatureMinAddWhenBeMain>
+					<MaxHitPointsPerNum>10</MaxHitPointsPerNum>
+					<LingNumberRate>0.3</LingNumberRate>
+					<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+					<BeautyWhenBeMain>15</BeautyWhenBeMain>
+					<WorktoMakeRate>1</WorktoMakeRate>
+					<WorktoBuildRate>1</WorktoBuildRate>
+				</BeMaterial>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="100"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+		</ThingDef>
+	</List>
+</ThingDefs>

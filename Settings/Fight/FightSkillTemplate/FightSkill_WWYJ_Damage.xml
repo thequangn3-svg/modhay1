@@ -1,0 +1,140 @@
+<FightSkills>
+	<List>
+		<Skill Name="DamageSkill_WWYJ_1">
+			<DisplayName>Chân · Tiên Thiên Cương Khí</DisplayName>
+			<IsTemplate>0</IsTemplate>
+			<Kind>Damage</Kind>
+			<Element>None</Element>
+			<ShowInUI>1</ShowInUI>
+			<SingTime>1</SingTime>
+			<CD>5</CD>
+			<LingCost>100</LingCost>
+			<SingAni>assemble</SingAni>
+			<CastAni>LJjineng4</CastAni>
+			<Value>100</Value>
+			<TargetCamp>Enemy</TargetCamp>
+			
+			<Shape>Missile</Shape>
+			<SelectType>Target</SelectType>
+			<MissileEffect>26</MissileEffect>
+			<HitEffect>61</HitEffect>
+			<Missile>	<p1>0</p1>
+				<p2>0</p2>
+				<p3>0</p3>
+				<p4>0</p4>
+			</Missile>
+		</Skill>
+		
+		<Skill Name="DamageSkill_WWYJ_2">
+			<DisplayName>Chân · Liệt Diễm Quyết</DisplayName>
+			<IsTemplate>0</IsTemplate>
+			<Kind>Damage</Kind>
+			<Element>Huo</Element>
+			<ShowInUI>1</ShowInUI>
+			<SingTime>1</SingTime>
+			<CD>30</CD>
+			<LingCost>300</LingCost>
+			<SingAni>assemble</SingAni>
+			<CastAni>LJjineng4</CastAni>
+			<Value>600</Value>
+			<TargetCamp>Enemy</TargetCamp>
+			
+			<Shape>Single</Shape>
+			<SelectType>Target</SelectType>
+			<HitEffect>39</HitEffect>
+		</Skill>
+		
+		<Skill Name="DamageSkill_WWYJ_3">
+			<DisplayName>Chân · Canh Kim Thần Lôi</DisplayName>
+			<IsTemplate>0</IsTemplate>
+			<Kind>Damage</Kind>
+			<Element>Jin</Element>
+			<ShowInUI>1</ShowInUI>
+			<SingTime>1</SingTime>
+			<CD>1</CD>
+			<LingCost>75</LingCost>
+			<SingAni>assemble</SingAni>
+			<CastAni>LJjineng4</CastAni>
+			<Value>50</Value>
+			<TargetCamp>Enemy</TargetCamp>
+			
+			<Shape>Missile</Shape>
+			<SelectType>Target</SelectType>
+			<MissileEffect>20</MissileEffect>
+			<HitEffect>56</HitEffect>
+			<Missile>	<p1>0</p1>
+				<p2>0</p2>
+				<p3>0</p3>
+				<p4>0</p4>
+			</Missile>
+		</Skill>
+		
+		<Skill Name="DamageSkill_WWYJ_4">
+			<DisplayName>Chân · Diệt Tuyệt Thần Quang</DisplayName>
+			<IsTemplate>0</IsTemplate>
+			<Kind>Damage</Kind>
+			<Element>None</Element>
+			<ShowInUI>1</ShowInUI>
+			<SingTime>1</SingTime>
+			<CD>10</CD>
+			<LingCost>800</LingCost>
+			<SingAni>assemble</SingAni>
+			<CastAni>LJjineng4</CastAni>
+			<Value>800</Value>
+			<TargetCamp>Enemy</TargetCamp>
+			
+			<Shape>Missile</Shape>
+			<SelectType>Target</SelectType>
+			<MissileEffect>26</MissileEffect>
+			<HitEffect>61</HitEffect>
+			<Missile>	<p1>0</p1>
+				<p2>0</p2>
+				<p3>0</p3>
+				<p4>0</p4>
+			</Missile>
+		</Skill>
+		
+		
+		<Skill Name="DamageSkill_WWYJ_5"><DisplayName>Chân · Thái Hư Thần Lôi</DisplayName>
+			<IsTemplate>0</IsTemplate>
+			<Kind>Damage</Kind>
+			<Element>None</Element>
+			<ShowInUI>1</ShowInUI>
+			<SingTime>1</SingTime>
+			<CD>45</CD>
+			<LingCost>200</LingCost>
+			<SingAni>assemble</SingAni>
+			<CastAni>LJjineng4</CastAni>
+			<Value>90</Value>
+			<TargetCamp>Enemy</TargetCamp>
+			
+			<Shape>Missile</Shape>
+			<SelectType>AllNpc</SelectType>
+			<MissileEffect>18</MissileEffect>
+			<HitEffect>56</HitEffect>
+			<Missile>	<p1>1</p1>
+				<p2>0</p2>
+				<p3>1</p3>
+				<p4>0</p4>
+			</Missile>
+		</Skill>
+	
+		<Skill Name="DamageSkill_WWYJ_6"><DisplayName>Chân · Trảm Niệm Kiếm</DisplayName>
+			<IsTemplate>0</IsTemplate>
+			<Kind>Damage</Kind>
+			<Element>None</Element>
+			<ShowInUI>1</ShowInUI>
+			<SingTime>1</SingTime>
+			<CD>600</CD>
+			<LingCost>5000</LingCost>
+			<SingAni>assemble</SingAni>
+			<CastAni>LJjineng4</CastAni>
+			<Value>2000</Value>
+			<TargetCamp>Enemy</TargetCamp>
+			
+			<Shape>Single</Shape>
+			<SelectType>LowLing</SelectType>
+			<HitEffect>42</HitEffect>
+		</Skill>
+	</List>
+</FightSkills>

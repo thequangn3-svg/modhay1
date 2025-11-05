@@ -1,0 +1,276 @@
+<ThingDefs>
+	<List>
+		<ThingDef Type="Item" Name="Item_LunHui_BoxBase" Parent="MaterialBase">
+			<ThingName>Hộp Báu Bí Ẩn</ThingName>
+			<MaxStack>1</MaxStack>
+			<TexPath>Spr\Object\xiangzi.png</TexPath>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng rất nhiều bảo vật thần bí.</Desc>
+			<Beauty>15</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>None</ElementKind>
+			<Tags>
+				<Tag Name="_StoneBox" Level="10"/>
+			</Tags>
+			<Flammability>
+				<Flammability>0</Flammability>
+			</Flammability>
+			<Item Lable="Other">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="1"/>
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="1" />
+						<SalePrice Value="9999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="1" />
+						<SalePrice Value="9999" />
+					</li>
+				</Prices>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Hộp</FabaoSuffix>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingCrystal" count="100"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_Money" Parent="MaterialBase">
+			<ThingName>Tam Giới Bảo Sao</ThingName>
+			<MaxStack>9999</MaxStack>
+			<TexPath>Spr\Object\money.png</TexPath>
+			<Desc>Bảo sao thần bí đến từ thế giới khác, có giá trị tối cao trong giới tu tiên, có thể mua được những thứ đắt giá nhất.</Desc>
+			<Beauty>15</Beauty>
+			<Rate>12</Rate>
+			<ElementKind>None</ElementKind>
+			<Flammability>
+				<Flammability>0</Flammability>
+			</Flammability>
+			<Item Lable="Other">
+				<Prices>
+					<TalkType>3</TalkType>
+					<BaseCount>1</BaseCount>
+					<li PriceTag="School">
+						<BuyPrice Value="1"/>
+						<SalePrice Value="99999" />
+					</li>
+					<li PriceTag="Trade">
+						<BuyPrice Value="1" />
+						<SalePrice Value="99999" />
+					</li>
+					<li PriceTag="Auction">
+						<BuyPrice Value="1" />
+						<SalePrice Value="99999" />
+					</li>
+				</Prices>
+				<NotRandom>1</NotRandom>
+				<FabaoSuffix>Sao</FabaoSuffix>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+					<CostItems>
+						<Item name="Item_LingStone" count="100"/>
+					</CostItems>
+				</BeMade>
+			</Item>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_MaterialBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Vật Liệu Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng rất nhiều vật liệu thần bí.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Mở hộp vật liệu bí ẩn." Story="Story_Item_LunHui_MaterialBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_DanBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Đan Dược Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng rất nhiều đan dược thần bí.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Mở hộp đan dược bí ẩn." Story="Story_Item_LunHui_DanBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_RockBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Linh Thạch Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng rất nhiều linh thạch thần bí. (Thiên Lăng Thần Ngọc, Thiên Trụ Thạch, Linh Tinh, Linh Thạch, Tinh Tủy, Huyền Thiết Quặng, Ngô Đồng Mộc, Linh Mộc, da Nai, Phi Bì)</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Mở hộp linh thạch bí ẩn." Story="Story_Item_LunHui_RockBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_MetalBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Linh Bảo Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng rất nhiều linh bảo thần bí. (Linh bảo Kim, Mộc, Thủy, Hỏa, Thổ, Giáng Ôn Châu, máu Yêu Thú, Thiên Kiếp Chi Tức, Long Lân)</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Mở hộp linh bảo bí ẩn." Story="Story_Item_LunHui_MetalBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_SoulBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Linh Tài Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng rất nhiều linh tài thần bí. (U Phách, Ninh Phách, Linh Phách, Linh Tinh Gạch, Thiên Trụ Thạch Gạch, Tinh Tủy Đĩnh, Linh Mộc Liệu, Ngô Đồng Mộc Liệu, Kim Ti Mộc Liệu)</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Mở hộp linh tài bí ẩn." Story="Story_Item_LunHui_SoulBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_BookBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Bảo Điển Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng hai bản bảo điển thần bí. (Ngưu Bỉ Bảo Điển, Ngưu Bỉ Ngọc Hàm)</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Mở hộp bảo điển bí ẩn." Story="Story_Item_LunHui_BookBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox1" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Thái Hòa Thập Lục Động Thiên.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox1" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox2" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Kỷ Dần Cửu Xung Đa Bảo Chân Giải.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox2" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox3" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Thất Sát Kiếm Quyết.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox3" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox4" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Ngọc Thanh Tiên Pháp.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox4" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox5" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Thâu Thiên Quyết.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox5" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox6" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Cửu Chuyển Kim Đan Trực Chỉ.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox6" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox7" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Thái Thượng Vong Tình Đạo.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox7" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox8" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Bắc Đẩu Động Tâm Kiếp Pháp.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox8" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox9" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Trường Sinh Lục Đạo Luân Hồi Kinh.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox9" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox10" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Tam Dương Tam Muội Bính Đinh Luyện Hỏa Quyết.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox10" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_GongBox11" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả công pháp bí tịch của Quỳ Hoa Luyện Thần Đại Pháp.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_GongBox11" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_MagicBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Thần Công Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng bí tịch công pháp thần thông hữu dụng.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_MagicBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_WonderBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Kỳ Quan Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả các lõi kỳ quan của các môn phái lớn.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_WonderBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_MiBaoBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Bí Bảo Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả các bí bảo linh thai của các đại năng cổ xưa.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp bí bảo bí ẩn" Story="Story_Item_LunHui_MiBaoBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_ZhenTuBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Trận Đồ Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả các trận đồ của các đại năng cổ xưa.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp thần công bí ẩn" Story="Story_Item_LunHui_ZhenTuBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_ClothesBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Pháp Y Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả các pháp y thần kỳ của các đại năng cổ xưa.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp pháp y bí ẩn" Story="Story_Item_LunHui_ClothesBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_CapeBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Áo Choàng Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả các áo choàng thần kỳ của các đại năng cổ xưa.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp áo choàng bí ẩn" Story="Story_Item_LunHui_CapeBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+
+		<ThingDef Type="Item" Name="Item_LunHui_HorseBox" Parent="Item_LunHui_BoxBase">
+			<ThingName>Hộp Linh Khế Bí Ẩn</ThingName>
+			<Desc>Hộp báu bí ẩn đến từ thế giới khác, bên trong chứa đựng tất cả các linh khế của các đại năng cổ xưa.</Desc>
+			<StoryBnts>
+				<li Name="Mở" Desc="Hộp linh khế bí ẩn" Story="Story_Item_LunHui_HorseBox" Cost="5" Icon="res/Sprs/ui/icon_hand"/>
+			</StoryBnts>
+		</ThingDef>
+	</List>
+</ThingDefs>

@@ -1,0 +1,126 @@
+<ThingDefs>
+	<List>
+		<ThingDef Type="Building" Name="FillBase">
+			<TileID>223</TileID>
+			<Desc>RoofBase</Desc>
+			<SelectAble>1</SelectAble>
+			<CastShadow>0</CastShadow>
+			<Beauty>2</Beauty>
+			<BlockMissile>0</BlockMissile>
+			<VisionRadius>0</VisionRadius>
+			<ColliderKind>None</ColliderKind>
+			<Collider>
+				<Data>
+					[2]
+				</Data>
+			</Collider>
+			<Building>
+				<NoFengshui>1</NoFengshui>
+				<FillTarrain>Mud</FillTarrain>
+				<BuildMode>Rect</BuildMode>
+				<CanMakeRoom>0</CanMakeRoom>
+				<LeaveResourcesWhenKilled>0</LeaveResourcesWhenKilled>
+				<RemovePriceFactor>0.5</RemovePriceFactor>
+				<BePackage>0</BePackage>
+				<BlockLight>0</BlockLight>
+				<RestEffectiveness>1</RestEffectiveness>
+				<IsVirtualBuilding>1</IsVirtualBuilding>
+				<BeMade>
+					<WorkToMake>5</WorkToMake>
+					<Quality>0</Quality>
+				</BeMade>
+			</Building>
+		</ThingDef>
+		
+		<ThingDef Type="Building" Name="WRJ_FillSoil" Parent="FillBase">
+			<Color>EEEE00FF</Color>
+			<ThingName>Cải Tạo Đất (đơn giản)</ThingName>
+			<Desc>Cải tạo một khu vực thành [color=#EEEE00]đất[/color]. Công việc này tốn 100 thời gian.</Desc>
+			<Building>
+				<FillTarrain>Soil</FillTarrain>
+				<TerrainAffordanceNeeded>All</TerrainAffordanceNeeded>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+				</BeMade>
+			</Building>
+		</ThingDef>
+		
+		<ThingDef Type="Building" Name="WRJ_FillShallowWater" Parent="FillBase">
+			<Color>98F5FFFF</Color>
+			<ThingName>Cải Tạo Nước Nông (đơn giản)</ThingName>
+			<Desc>Cải tạo một khu vực đất liền thành [color=#98F5FF]nước nông[/color]. Công việc này tốn 100 thời gian.</Desc>
+			<Building>
+				<FillTarrain>ShallowWater</FillTarrain>
+				<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+				</BeMade>
+			</Building>
+		</ThingDef>
+		
+		<ThingDef Type="Building" Name="WRJ_FillFertileSoil" Parent="FillBase">
+			<Color>C1FFC1FF</Color>
+			<ThingName>Cải Tạo Đất Màu Mỡ (đơn giản)</ThingName>
+			<Desc>Cải tạo một khu vực đất liền thành [color=#C1FFC1]đất màu mỡ[/color]. Công việc này tốn 100 thời gian.</Desc>
+			<Building>
+				<FillTarrain>FertileSoil</FillTarrain>
+				<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+				</BeMade>
+			</Building>
+		</ThingDef>
+		
+		<ThingDef Type="Building" Name="WRJ_FillLingSoil" Parent="FillBase">
+			<Color>66CD00FF</Color>
+			<ThingName>Cải Tạo Linh Thổ (đơn giản)</ThingName>
+			<Desc>Cải tạo một khu vực thành [color=#66CD00]linh thổ[/color]. Công việc này tốn 100 thời gian.</Desc>
+			<Building>
+				<FillTarrain>LingSoil</FillTarrain>
+				<TerrainAffordanceNeeded>GroundShallowWater</TerrainAffordanceNeeded>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+				</BeMade>
+			</Building>
+		</ThingDef>
+		
+		<ThingDef Type="Building" Name="WRJ_FillDepthWater" Parent="FillBase">
+			<Color>98F5FFFF</Color>
+			<ThingName>Cải Tạo Nước Sâu (đơn giản)</ThingName>
+			<Desc>Cải tạo một khu vực nước nông thành [color=#98F5FF]nước sâu[/color]. Công việc này tốn 100 thời gian.</Desc>
+			<Building>
+				<FillTarrain>DepthWater</FillTarrain>
+				<TerrainAffordanceNeeded>GroundShallowWater</TerrainAffordanceNeeded>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+				</BeMade>
+			</Building>
+		</ThingDef>
+		
+		<ThingDef Type="Building" Name="WRJ_FillLingWater" Parent="FillBase">
+			<Color>98F5FFFF</Color>
+			<ThingName>Cải Tạo Linh Thủy (đơn giản)</ThingName>
+			<Desc>Cải tạo một khu vực nước nông thành [color=#98F5FF]linh thủy[/color]. Công việc này tốn 100 thời gian.</Desc>
+			<Building>
+				<FillTarrain>LingWater</FillTarrain>
+				<TerrainAffordanceNeeded>ShallowWater</TerrainAffordanceNeeded>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+				</BeMade>
+			</Building>
+		</ThingDef>
+		
+		<ThingDef Type="Building" Name="WRJ_FillYunHai" Parent="FillBase">
+			<Color>98F5FFFF</Color>
+			<ThingName>Cải Tạo Vân Hải (đơn giản)</ThingName>
+			<Desc>Cải tạo một khu vực có thể đi lại thành [color=#98F5FF]vân hải[/color]. Công việc này tốn 100 thời gian. Địa hình vân hải không thể đi lại và thay đổi này là không thể đảo ngược, xin hãy cẩn thận khi cải tạo.</Desc>
+			<Building>
+				<FillTarrain>YunHai</FillTarrain>
+				<TerrainAffordanceNeeded>GroundShallowWater</TerrainAffordanceNeeded>
+				<BeMade>
+					<WorkToMake>100</WorkToMake>
+				</BeMade>
+			</Building>
+		</ThingDef>
+	</List>
+</ThingDefs>
